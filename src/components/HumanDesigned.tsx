@@ -3,7 +3,7 @@ import { humanDesign } from "@/lib/site";
 
 /**
  * "Designed by people" section: makes clear that teachers, not AI, decide what
- * Zivoo teaches and how. Copy lives in `humanDesign` (src/lib/site.ts).
+ * Qubbee teaches and how. Copy lives in `humanDesign` (src/lib/site.ts).
  */
 export function HumanDesigned({ id = "human-title", tint = false, showLink = true }: { id?: string; tint?: boolean; showLink?: boolean }) {
   return (
@@ -27,8 +27,8 @@ export function HumanDesigned({ id = "human-title", tint = false, showLink = tru
         </dl>
         {showLink ? (
           <p className="small-note">
-            <Link href="/about#founder">Meet the teacher behind Zivoo</Link> ·{" "}
-            <Link href="/safety">How Zivoo keeps children safe</Link>
+            <Link href="/about#founder">Meet the teacher behind Qubbee</Link> ·{" "}
+            <Link href="/safety">How Qubbee keeps children safe</Link>
           </p>
         ) : null}
       </div>

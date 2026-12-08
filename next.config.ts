@@ -5,8 +5,12 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   turbopack: { root: __dirname },
   async redirects() {
-    // Temporary (307) so the target can move to Google Play without browsers caching it.
-    return [{ source: "/app/android", destination: ANDROID_APK_URL, permanent: false }];
+    return [
+      // The product page moved when Zivoo became Qubbee. Keep old links and bookmarks.
+      { source: "/product/zivoo", destination: "/product/qubbee", permanent: true },
+      // Temporary (307) so the target can move to Google Play without browsers caching it.
+      { source: "/app/android", destination: ANDROID_APK_URL, permanent: false },
+    ];
   },
   images: {
     formats: ["image/avif", "image/webp"],

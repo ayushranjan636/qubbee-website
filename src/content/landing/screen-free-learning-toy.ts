@@ -5,16 +5,16 @@ export const screenFreeToy: Landing = {
   kind: "toys",
   slug: "screen-free-learning-toy",
   title: "Screen-free learning toy for kids in India",
-  seoTitle: "Screen-Free Learning Toy for Kids in India (Ages 3-9) | Zivoo",
+  seoTitle: "Screen-Free Learning Toy for Kids in India (Ages 3-9) | Qubbee",
   description:
-    "Looking for a screen-free learning toy? What it is, why it helps children aged 3 to 9, what to look for, and how Zivoo teaches by conversation instead of a screen.",
+    "Looking for a screen-free learning toy? What it is, why it helps children aged 3 to 9, what to look for, and how Qubbee teaches by conversation instead of a screen.",
   eyebrow: "Buying guide",
   answer:
-    "A screen-free learning toy teaches children without a display to watch or tap. The best ones keep the child talking, thinking and answering. Zivoo is a screen-free AI learning toy for ages 3 to 9: children talk to it for stories, shlokas, phonics, maths and spelling, and parents see progress in an app.",
+    "A screen-free learning toy teaches children without a display to watch or tap. The best ones keep the child talking, thinking and answering. Qubbee is a screen-free AI learning toy for ages 3 to 9: children talk to it for stories, shlokas, phonics, maths and spelling, and parents see progress in an app.",
   highlights: [
     "Screen-free toys replace watching and tapping with talking, listening and imagining.",
     "Look for a toy where the child does the thinking, that grows with them, and that handles children's data carefully.",
-    "Zivoo is voice-only: no screen at all, started by saying “Hey Zivoo”.",
+    "Qubbee is voice-only: no screen at all, started by saying “Hey Qubbee”.",
     priceLine,
   ],
   sections: [
@@ -48,16 +48,16 @@ export const screenFreeToy: Landing = {
       ],
     },
     {
-      id: "zivoo",
-      heading: "How Zivoo works as a screen-free learning toy",
+      id: "qubbee",
+      heading: "How Qubbee works as a screen-free learning toy",
       blocks: [
         {
           type: "p",
-          text: "Zivoo has no screen and nothing to tap. Your child switches it on, says “Hey Zivoo” and talks. Zivoo answers in a sentence or two and then asks something back, so every question becomes a short conversation.",
+          text: "Qubbee has no screen and nothing to tap. Your child switches it on, says “Hey Qubbee” and talks. Qubbee answers in a sentence or two and then asks something back, so every question becomes a short conversation.",
         },
         {
           type: "table",
-          caption: "What children do with Zivoo",
+          caption: "What children do with Qubbee",
           head: ["Activity", "What happens"],
           rows: [
             ["Stories", "Built-in stories told with feeling, new stories on any topic, and questions afterwards"],
@@ -70,7 +70,7 @@ export const screenFreeToy: Landing = {
         },
         {
           type: "p",
-          text: "See every activity on the [features page](/features), or the [price and specifications](/product/zivoo).",
+          text: "See every activity on the [features page](/features), or the [price and specifications](/product/qubbee).",
         },
       ],
     },
@@ -83,7 +83,7 @@ export const screenFreeToy: Landing = {
           items: [
             "**Age fit:** does it grow with your child, or will it be outgrown in a month?",
             "**Who does the thinking:** your child, or the toy?",
-            "**For talking toys:** when does the microphone listen, are recordings saved, and what can parents control? Read [how Zivoo keeps children safe](/safety).",
+            "**For talking toys:** when does the microphone listen, are recordings saved, and what can parents control? Read [how Qubbee keeps children safe](/safety).",
             "**Honest claims:** be wary of toys that promise to make a child “smarter”.",
           ],
         },
@@ -97,15 +97,15 @@ export const screenFreeToy: Landing = {
   faqs: [
     {
       q: "What is the best screen-free learning toy for a 5-year-old?",
-      a: "The best choice keeps a 5-year-old active: talking, building, retelling or counting. Talking learning toys like Zivoo suit this age well because children can ask questions, play maths and phonics games, and hear and discuss stories without a screen.",
+      a: "The best choice keeps a 5-year-old active: talking, building, retelling or counting. Talking learning toys like Qubbee suit this age well because children can ask questions, play maths and phonics games, and hear and discuss stories without a screen.",
     },
     {
       q: "Are screen-free toys better for learning?",
       a: "For young children, toys that make them talk, think and play tend to support learning better than passive watching. Guidance from paediatric bodies stresses conversation and play over screen time for under-fives.",
     },
     {
-      q: "Is Zivoo completely screen-free?",
-      a: "Yes. Zivoo has no display. Children use it entirely by voice. Parents use a separate phone app for setup and progress.",
+      q: "Is Qubbee completely screen-free?",
+      a: "Yes. Qubbee has no display. Children use it entirely by voice. Parents use a separate phone app for setup and progress.",
     },
   ],
   keywords: ["screen-free learning toy", "screen free toys India", "educational toy without screen", "talking learning toy"],

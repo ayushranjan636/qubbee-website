@@ -4,13 +4,13 @@ import Image from "next/image";
 export const featureCards = {
   meet: {
     src: "/images/zivoo-feature-meet.webp",
-    alt: "Meet Zivoo: a learning friend that talks, listens and helps children learn out loud, with phonics, spelling, maths and stories.",
+    alt: "Meet Qubbee: a learning friend that talks, listens and helps children learn out loud, with phonics, spelling, maths and stories.",
     caption: "A learning friend that talks, listens and helps children learn out loud.",
   },
   hey: {
     src: "/images/zivoo-feature-hey-zivoo.webp",
-    alt: "Just say Hey Zivoo: microphone on top, glowing talk button that lights up while Zivoo listens, and a speaker with a warm, friendly voice.",
-    caption: "Say “Hey Zivoo” or press the glowing talk button. Zivoo listens and answers out loud.",
+    alt: "Just say Hey Qubbee: microphone on top, glowing talk button that lights up while Qubbee listens, and a speaker with a warm, friendly voice.",
+    caption: "Say “Hey Qubbee” or press the glowing talk button. Qubbee listens and answers out loud.",
   },
   practice: {
     src: "/images/zivoo-feature-practice.webp",
@@ -19,17 +19,17 @@ export const featureCards = {
   },
   privacy: {
     src: "/images/zivoo-feature-privacy.webp",
-    alt: "Back of Zivoo showing a physical microphone switch: slide to mute, slide back to talk. Parents see learning insights, never recordings.",
+    alt: "Back of Qubbee showing a physical microphone switch: slide to mute, slide back to talk. Parents see learning insights, never recordings.",
     caption: "A physical mic switch on the back: slide to mute, slide back to talk.",
   },
   battery: {
     src: "/images/zivoo-feature-battery.webp",
-    alt: "Zivoo battery: designed for up to 50 hours per charge, with USB-C charging and a rechargeable battery inside.",
+    alt: "Qubbee battery: designed for up to 50 hours per charge, with USB-C charging and a rechargeable battery inside.",
     caption: "Up to 50 hours per charge, with USB-C charging.",
   },
   size: {
     src: "/images/zivoo-feature-size.webp",
-    alt: "Zivoo size: 16 cm wide, 14 cm tall and 9.4 cm deep, small enough to hug and to sit on a desk, shelf or bedside table.",
+    alt: "Qubbee size: 16 cm wide, 14 cm tall and 9.4 cm deep, small enough to hug and to sit on a desk, shelf or bedside table.",
     caption: "16 × 14 × 9.4 cm: small enough to hug, sized for a desk, shelf or bedside table.",
   },
 } as const;

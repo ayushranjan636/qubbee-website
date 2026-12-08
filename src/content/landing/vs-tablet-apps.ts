@@ -3,18 +3,18 @@ import type { Landing } from "./types";
 
 export const vsTabletApps: Landing = {
   kind: "compare",
-  slug: "zivoo-vs-tablet-learning-apps",
-  title: "Zivoo vs tablet learning apps",
-  seoTitle: "Zivoo vs Tablet Learning Apps: Screen-Free vs Screens | Zivoo",
+  slug: "qubbee-vs-tablet-learning-apps",
+  title: "Qubbee vs tablet learning apps",
+  seoTitle: "Qubbee vs Tablet Learning Apps: Screen-Free vs Screens | Qubbee",
   description:
-    "Tablet app or screen-free toy? An honest comparison of Zivoo and tablet learning apps for children aged 3 to 9: attention, language and screen time.",
+    "Tablet app or screen-free toy? An honest comparison of Qubbee and tablet learning apps for children aged 3 to 9: attention, language and screen time.",
   eyebrow: "Comparison",
   answer:
-    "Tablet learning apps teach through a screen: children watch, tap and swipe. Zivoo teaches with no screen at all: children talk, listen and think out loud. Apps are strong at visual activities such as tracing letters; Zivoo is strong at conversation, stories, shlokas, phonics, spoken maths and spelling, without adding to screen time.",
+    "Tablet learning apps teach through a screen: children watch, tap and swipe. Qubbee teaches with no screen at all: children talk, listen and think out loud. Apps are strong at visual activities such as tracing letters; Qubbee is strong at conversation, stories, shlokas, phonics, spoken maths and spelling, without adding to screen time.",
   highlights: [
-    "Apps are visual and tap-driven; Zivoo is spoken and conversation-driven.",
-    "Zivoo adds learning time without adding screen time.",
-    "Parents still see progress, in the separate Zivoo Parents app.",
+    "Apps are visual and tap-driven; Qubbee is spoken and conversation-driven.",
+    "Qubbee adds learning time without adding screen time.",
+    "Parents still see progress, in the separate Qubbee Parents app.",
     priceLine,
   ],
   sections: [
@@ -24,15 +24,15 @@ export const vsTabletApps: Landing = {
       blocks: [
         {
           type: "table",
-          caption: "Zivoo compared with a typical tablet learning app",
-          head: ["", "Zivoo", "Typical tablet app"],
+          caption: "Qubbee compared with a typical tablet learning app",
+          head: ["", "Qubbee", "Typical tablet app"],
           rows: [
             ["Screen", "None", "Yes"],
             ["How the child takes part", "Talking, listening, answering", "Watching, tapping, swiping"],
             ["Language practice", "Spoken conversation with questions back", "Mostly listening and tapping"],
             ["Good for", "Stories, shlokas, phonics, spoken maths, spelling, curiosity", "Tracing, visual puzzles, videos"],
             ["Bedtime friendly", "Yes, no glowing display", "Screens before sleep are best avoided"],
-            ["Parent visibility", "Zivoo Parents app", "In-app reports, varies"],
+            ["Parent visibility", "Qubbee Parents app", "In-app reports, varies"],
             ["Shared device", "Child's own toy", "Often a parent's phone or tablet"],
           ],
         },
@@ -55,9 +55,9 @@ export const vsTabletApps: Landing = {
         {
           type: "ul",
           items: [
-            "**Choose Zivoo** for talk-based learning (stories, shlokas, phonics, maths, spelling) without adding screen time.",
+            "**Choose Qubbee** for talk-based learning (stories, shlokas, phonics, maths, spelling) without adding screen time.",
             "**Use a good app** for visual skills such as tracing letters, with a parent nearby and a time limit.",
-            "Many families use Zivoo to replace some app time, not all of it.",
+            "Many families use Qubbee to replace some app time, not all of it.",
           ],
         },
       ],
@@ -70,10 +70,10 @@ export const vsTabletApps: Landing = {
     },
     {
       q: "Can a screen-free toy teach as much as an app?",
-      a: "For spoken skills such as vocabulary, stories, phonics sounds, mental maths and spelling out loud, a conversational toy like Zivoo is well suited. Visual skills such as handwriting still need pencil, paper or a book.",
+      a: "For spoken skills such as vocabulary, stories, phonics sounds, mental maths and spelling out loud, a conversational toy like Qubbee is well suited. Visual skills such as handwriting still need pencil, paper or a book.",
     },
   ],
-  keywords: ["screen-free alternative to tablet", "learning apps vs toys", "reduce screen time kids India", "Zivoo vs apps"],
+  keywords: ["screen-free alternative to tablet", "learning apps vs toys", "reduce screen time kids India", "Qubbee vs apps"],
   published: "2026-10-29",
   image: images.story,
 };

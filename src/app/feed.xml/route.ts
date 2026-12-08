@@ -24,7 +24,7 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Zivoo: screen-free learning guides for parents</title>
+    <title>Qubbee: screen-free learning guides for parents</title>
     <link>${absoluteUrl("/blog")}</link>
     <atom:link href="${absoluteUrl("/feed.xml")}" rel="self" type="application/rss+xml" />
     <description>Practical guides on screen time, screen-free activities, language development and learning through conversation.</description>

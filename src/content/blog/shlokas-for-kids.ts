@@ -19,7 +19,7 @@ export const shlokasForKids: Post = {
   ],
   image: {
     src: "/images/story-time.webp",
-    alt: "A parent and child in bed in the evening, listening to Zivoo on the bedside table.",
+    alt: "A parent and child in bed in the evening, listening to Qubbee on the bedside table.",
     width: 1536,
     height: 1024,
   },
@@ -88,8 +88,8 @@ export const shlokasForKids: Post = {
         },
         {
           type: "callout",
-          title: "Learning shlokas with Zivoo",
-          text: "[Zivoo](/toys/shloka-learning-toy), our screen-free AI learning toy, knows all nine shlokas above. A child can say “Hey Zivoo, teach me the Ganesha shloka” and Zivoo teaches it line by line, repeat-after-me, or “What does the Gayatri mantra mean?” for a simple explanation. It's a patient practice partner between family sessions, never a replacement for saying shlokas together.",
+          title: "Learning shlokas with Qubbee",
+          text: "[Qubbee](/toys/shloka-learning-toy), our screen-free AI learning toy, knows all nine shlokas above. A child can say “Hey Qubbee, teach me the Ganesha shloka” and Qubbee teaches it line by line, repeat-after-me, or “What does the Gayatri mantra mean?” for a simple explanation. It's a patient practice partner between family sessions, never a replacement for saying shlokas together.",
         },
       ],
     },

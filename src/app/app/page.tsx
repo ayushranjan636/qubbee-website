@@ -8,33 +8,33 @@ import { appDownloads, site } from "@/lib/site";
  * X-Robots-Tag header in next.config.ts).
  */
 export const metadata: Metadata = {
-  title: { absolute: "Welcome to the family · Zivoo" },
-  description: "Thank you for adopting Zivoo. Download the Zivoo Parent app and set up your Zivoo in a few minutes.",
+  title: { absolute: "Welcome to the family · Qubbee" },
+  description: "Thank you for adopting Qubbee. Download the Qubbee Parent app and set up your Qubbee in a few minutes.",
   alternates: { canonical: "/app" },
   robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
-  openGraph: { title: "Welcome to the family · Zivoo", description: "Set up your Zivoo in a few minutes." },
+  openGraph: { title: "Welcome to the family · Qubbee", description: "Set up your Qubbee in a few minutes." },
 };
 
 const steps = [
   {
-    title: "Download the Zivoo app",
-    body: "Get the Zivoo Parent app below and create your account with your email. We'll send you a 6-digit code to confirm it.",
+    title: "Download the Qubbee app",
+    body: "Get the Qubbee Parent app below and create your account with your email. We'll send you a 6-digit code to confirm it.",
   },
   {
-    title: "Turn on Zivoo",
+    title: "Turn on Qubbee",
     body: "Press the button on the base until the light comes on.",
   },
   {
-    title: "Put Zivoo in setup mode",
+    title: "Put Qubbee in setup mode",
     body: "Hold the leaf button for 5 seconds, until the light pulses slowly.",
   },
   {
     title: "Connect to your home Wi-Fi",
-    body: "In the app, tap Connect toy and scan the setup code from the card in the box (also inside the battery door). Choose your Wi-Fi and Zivoo joins it.",
+    body: "In the app, tap Connect toy and scan the setup code from the card in the box (also inside the battery door). Choose your Wi-Fi and Qubbee joins it.",
   },
   {
-    title: "Say \u201cHey Zivoo!\u201d",
-    body: "That's it. Your child can start talking with Zivoo, and you can choose activities and see progress in the app.",
+    title: "Say \u201cHey Qubbee!\u201d",
+    body: "That's it. Your child can start talking with Qubbee, and you can choose activities and see progress in the app.",
   },
 ];
 
@@ -45,7 +45,7 @@ export default function AppWelcomePage() {
         <div className="hero-wash" aria-hidden="true" />
         <div className="container page-hero-inner">
           <p className="eyebrow">Welcome to the family</p>
-          <h1 id="welcome-title">Thank you for adopting Zivoo.</h1>
+          <h1 id="welcome-title">Thank you for adopting Qubbee.</h1>
           <p className="lede">
             Your new learning friend is ready to meet your child. Setting up takes about five minutes: all you need
             is your phone and your home Wi-Fi.
@@ -81,8 +81,8 @@ export default function AppWelcomePage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">Download now</p>
-            <h2 id="download-title">Get the Zivoo Parent app</h2>
-            <p className="section-lede">Free. Your phone is only needed to set up Zivoo and to follow along.</p>
+            <h2 id="download-title">Get the Qubbee Parent app</h2>
+            <p className="section-lede">Free. Your phone is only needed to set up Qubbee and to follow along.</p>
           </div>
           <AppDownloads androidHref={appDownloads.android.href} androidSize={appDownloads.android.size} />
         </div>
@@ -97,10 +97,10 @@ export default function AppWelcomePage() {
               10 minutes.
             </li>
             <li>
-              <strong>The app can&rsquo;t find Zivoo:</strong> keep your phone close to it, with Bluetooth on.
+              <strong>The app can&rsquo;t find Qubbee:</strong> keep your phone close to it, with Bluetooth on.
             </li>
             <li>
-              <strong>Wi-Fi won&rsquo;t connect:</strong> Zivoo needs 2.4 GHz Wi-Fi; passwords are case-sensitive.
+              <strong>Wi-Fi won&rsquo;t connect:</strong> Qubbee needs 2.4 GHz Wi-Fi; passwords are case-sensitive.
             </li>
           </ul>
           {site.contactEmail ? (

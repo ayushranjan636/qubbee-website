@@ -10,7 +10,7 @@
  * The key file is public/<KEY>.txt (it must stay deployed).
  */
 const KEY = "c7947d57d56265d3e34e472839f16d74";
-const ORIGIN = "https://www.zivootoy.in";
+const ORIGIN = "https://www.qubbee.in";
 
 const paths = process.argv.slice(2);
 let urls;

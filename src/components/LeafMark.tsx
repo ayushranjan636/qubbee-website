@@ -1,5 +1,5 @@
 /**
- * Two-leaf sprig taken from the Zivoo logo: a teal leaf and a coral leaf.
+ * Two-leaf sprig taken from the Qubbee logo: a teal leaf and a coral leaf.
  * Used as the active-navigation indicator and as a quiet list marker.
  */
 export function LeafMark({ className, title }: { className?: string; title?: string }) {

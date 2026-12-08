@@ -18,7 +18,7 @@ export const spellingGames: Post = {
   ],
   image: {
     src: "/images/counting-practice.webp",
-    alt: "A girl at a table holding up three fingers while talking to Zivoo during a learning activity.",
+    alt: "A girl at a table holding up three fingers while talking to Qubbee during a learning activity.",
     width: 1536,
     height: 1024,
   },
@@ -92,12 +92,12 @@ export const spellingGames: Post = {
       ],
     },
     {
-      id: "zivoo",
-      heading: "Spelling practice with Zivoo",
+      id: "qubbee",
+      heading: "Spelling practice with Qubbee",
       blocks: [
         {
           type: "p",
-          text: "Spoken spelling and phonics are activities on [Zivoo](/features#words-title), our screen-free AI learning toy. A child can ask \"How do you spell elephant?\" or practise blending sounds into words, out loud and without a screen. It's meant to complement the games above, not replace playing them together.",
+          text: "Spoken spelling and phonics are activities on [Qubbee](/features#words-title), our screen-free AI learning toy. A child can ask \"How do you spell elephant?\" or practise blending sounds into words, out loud and without a screen. It's meant to complement the games above, not replace playing them together.",
         },
       ],
     },

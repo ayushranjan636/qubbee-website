@@ -8,37 +8,37 @@ import { discountPct, inr, product, productHref, site } from "@/lib/site";
 const p = product.preorder;
 
 export const metadata = pageMetadata({
-  title: "Zivoo Pre-order India: Opens 23 Nov 2026 at ₹5,999 (MRP ₹9,999)",
+  title: "Qubbee Pre-order India: Opens 23 Nov 2026 at ₹5,999 (MRP ₹9,999)",
   absoluteTitle: true,
   description:
-    "Pre-order Zivoo, the screen-free AI learning toy for kids aged 3-9. Pre-orders open 23 November 2026 in India at ₹5,999, 40% off ₹9,999. Join the free waitlist.",
+    "Pre-order Qubbee, the screen-free AI learning toy for kids aged 3-9. Pre-orders open 23 November 2026 in India at ₹5,999, 40% off ₹9,999. Join the free waitlist.",
   path: "/pre-order",
 });
 
 const preorderFaqs: FaqItem[] = [
   {
-    q: "When do Zivoo pre-orders open?",
+    q: "When do Qubbee pre-orders open?",
     a: `Pre-orders open on ${p.opensLabel}. Waitlist members are emailed first, the moment they open.`,
   },
   {
-    q: "How much does Zivoo cost?",
+    q: "How much does Qubbee cost?",
     a: `The introductory pre-order price is ${inr(p.price)}, ${discountPct}% off the regular price of ${inr(p.listPrice)}. The introductory price is valid until ${p.validUntilLabel}.`,
   },
   {
-    q: "When will my Zivoo ship?",
-    a: `Pre-ordered Zivoo toys ship ${product.ships}. We'll email you with your delivery details.`,
+    q: "When will my Qubbee ship?",
+    a: `Pre-ordered Qubbee toys ship ${product.ships}. We'll email you with your delivery details.`,
   },
   {
-    q: "Where can I get Zivoo?",
-    a: "Zivoo is sold in India. Pre-orders open on this website.",
+    q: "Where can I get Qubbee?",
+    a: "Qubbee is sold in India. Pre-orders open on this website.",
   },
   {
     q: "Is joining the waitlist an order?",
     a: "No. Joining the waitlist is free and doesn't commit you to anything. We'll email you when pre-orders open, and you decide then.",
   },
   {
-    q: "What do I need to use Zivoo?",
-    a: `Home Wi-Fi and an Android phone for the ${product.app}, which you use to set Zivoo up. After that, your child just says "${product.wakeWord}".`,
+    q: "What do I need to use Qubbee?",
+    a: `Home Wi-Fi and an Android phone for the ${product.app}, which you use to set Qubbee up. After that, your child just says "${product.wakeWord}".`,
   },
 ];
 
@@ -51,9 +51,9 @@ export default function PreorderPage() {
           <p className="glass-chip">
             <span className="status-dot" aria-hidden="true" /> Pre-orders open {p.opensLabel}
           </p>
-          <h1 id="preorder-title">Pre-order Zivoo in India</h1>
+          <h1 id="preorder-title">Pre-order Qubbee in India</h1>
           <p className="lede">
-            Zivoo, the screen-free AI learning toy for children aged {product.ages.label}, opens for pre-order on{" "}
+            Qubbee, the screen-free AI learning toy for children aged {product.ages.label}, opens for pre-order on{" "}
             {p.opensLabel} at <strong>{inr(p.price)}</strong> <s>{inr(p.listPrice)}</s>, {discountPct}% off until{" "}
             {p.validUntilLabel}. Orders ship {product.ships}.
           </p>
@@ -62,7 +62,7 @@ export default function PreorderPage() {
               Join the free waitlist
             </a>
             <Link href={productHref} className="btn btn-secondary">
-              See Zivoo
+              See Qubbee
             </Link>
           </div>
         </div>
@@ -72,7 +72,7 @@ export default function PreorderPage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">Pre-order details</p>
-            <h2 id="pre-glance-title">Everything about the Zivoo pre-order</h2>
+            <h2 id="pre-glance-title">Everything about the Qubbee pre-order</h2>
           </div>
           <dl className="glance">
             <div>
@@ -109,7 +109,7 @@ export default function PreorderPage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">How it works</p>
-            <h2 id="steps-title">From waitlist to your child&rsquo;s first &ldquo;Hey Zivoo&rdquo;</h2>
+            <h2 id="steps-title">From waitlist to your child&rsquo;s first &ldquo;Hey Qubbee&rdquo;</h2>
           </div>
           <ol className="steps">
             <li>
@@ -125,7 +125,7 @@ export default function PreorderPage() {
             <li>
               <span className="step-num">03</span>
               <h3>Set up and talk</h3>
-              <p>Connect Zivoo to Wi-Fi with the {product.app}. Your child says &ldquo;{product.wakeWord}&rdquo;.</p>
+              <p>Connect Qubbee to Wi-Fi with the {product.app}. Your child says &ldquo;{product.wakeWord}&rdquo;.</p>
             </li>
           </ol>
         </div>
@@ -154,7 +154,7 @@ export default function PreorderPage() {
             "@type": "WebPage",
             "@id": `${absoluteUrl("/pre-order")}#webpage`,
             url: absoluteUrl("/pre-order"),
-            name: "Pre-order Zivoo in India",
+            name: "Pre-order Qubbee in India",
             about: { "@id": PRODUCT_ID },
             inLanguage: "en-IN",
           },

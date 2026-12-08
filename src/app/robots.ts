@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
  * Every crawler may fetch public pages; only the API is excluded (the unlisted
  * owners' page /app is kept out of results by its noindex header). AI search and
  * assistant crawlers are named explicitly so
- * a future blanket rule (or a host-level bot filter) can't silently shut Zivoo
+ * a future blanket rule (or a host-level bot filter) can't silently shut Qubbee
  * out of AI answers. robots.txt is not access control; the API enforces its
  * own checks.
  */

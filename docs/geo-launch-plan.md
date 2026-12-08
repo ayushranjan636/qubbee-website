@@ -10,7 +10,7 @@ with dates working back from pre-orders opening on **23 November 2026**.
 1. **Deploy**, then run `npm run indexnow` once. It pings Bing/Yandex with every sitemap URL. Bing
    feeds ChatGPT search and Copilot. Run it again after any content change.
 2. **Google Search Console + Bing Webmaster Tools**: steps in `seo-owner-guide.md` §2. Submit
-   `sitemap.xml`; request indexing for `/`, `/product/zivoo`, `/pre-order`, `/features`, `/safety`
+   `sitemap.xml`; request indexing for `/`, `/product/qubbee`, `/pre-order`, `/features`, `/safety`
    and the nine `/toys/…` and `/compare/…` pages.
 3. **Vercel → Firewall / Bot protection**: make sure AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot,
    PerplexityBot) are **not** challenged or blocked. robots.txt already allows them.
@@ -24,14 +24,14 @@ with dates working back from pre-orders opening on **23 November 2026**.
 
 ## Before launch (by 20 Nov)
 
-7. **Real demo video (most important single asset).** 60–90 s of a real child using Zivoo: a story, a
+7. **Real demo video (most important single asset).** 60–90 s of a real child using Qubbee: a story, a
    shloka with repeat-after-me, the maths game. Upload to YouTube titled e.g.
-   "Zivoo: screen-free AI learning toy for kids (shlokas, phonics, maths)". Put the full transcript in
-   the description, plus a link to `https://www.zivootoy.in/product/zivoo`. Share as Reels/Shorts.
+   "Qubbee: screen-free AI learning toy for kids (shlokas, phonics, maths)". Put the full transcript in
+   the description, plus a link to `https://www.qubbee.in/product/qubbee`. Share as Reels/Shorts.
 8. **Amazon.in and Flipkart listings** (pre-order or "coming soon"). Marketplaces are a top source
    for AI shopping answers. Use the same title, price and facts as the site.
 9. **Wikidata**: create items for *Cogniveda LLP* (instance of: limited liability partnership;
-   country: India; headquarters: Tirupati; founder; official website) and *Zivoo* (instance of:
+   country: India; headquarters: Tirupati; founder; official website) and *Qubbee* (instance of:
    educational toy; manufacturer: Cogniveda LLP). Only facts that are publicly verifiable.
 10. **Startup listings**: Startup India (if DPIIT-recognised), Crunchbase, YourStory company page,
     Product Hunt (launch on 23 Nov).
@@ -47,11 +47,11 @@ with dates working back from pre-orders opening on **23 November 2026**.
     you are the maker.
 13. **Creators and schools**: send units to 5–10 parenting creators and 2–3 preschools for honest
     reviews. No paid "reviews" without clear #ad disclosure.
-14. **Customer reviews**: once real buyers have Zivoo, ask for reviews on Google and Amazon. Only then
+14. **Customer reviews**: once real buyers have Qubbee, ask for reviews on Google and Amazon. Only then
     add `aggregateRating` to the Product schema (never invent ratings).
 15. **Monthly AI check**: ask ChatGPT, Gemini, Perplexity and Copilot ~20 questions ("best AI toy for
-    kids in India", "shloka learning toy", "screen-free learning toy for 5 year old", "Zivoo price",
-    "is Zivoo safe"). Note where Zivoo appears and what is wrong, and fix the source of the error.
+    kids in India", "shloka learning toy", "screen-free learning toy for 5 year old", "Qubbee price",
+    "is Qubbee safe"). Note where Qubbee appears and what is wrong, and fix the source of the error.
 16. **Analytics**: enable Vercel Web Analytics (dashboard) or GA4. Referrals from chatgpt.com,
     perplexity.ai, gemini.google.com and copilot.microsoft.com show AI traffic, but undercount it.
 
@@ -66,7 +66,7 @@ with dates working back from pre-orders opening on **23 November 2026**.
 - **Safety certification**: the site promises certification details before orders ship. Toys sold in
   India need BIS certification (IS 9873; electric toys also IS 15644). Add the certificate details to
   the FAQ in `src/components/Faq.tsx` once issued.
-- **Phonics**: presented as a Zivoo activity with the note "reaches every Zivoo in a free software
+- **Phonics**: presented as a Qubbee activity with the note "reaches every Qubbee in a free software
   update shortly after launch" (`product.phonicsNote`). Delete the note when phonics ships.
 - **Photos**: images are labelled "Illustration". Replace with real product photos when available
   (real photos also help image search and trust).
@@ -75,28 +75,28 @@ with dates working back from pre-orders opening on **23 November 2026**.
 
 **FOR IMMEDIATE RELEASE**
 
-**Teacher-founded Indian company opens pre-orders for Zivoo, a screen-free AI learning toy that teaches
+**Teacher-founded Indian company opens pre-orders for Qubbee, a screen-free AI learning toy that teaches
 children shlokas, phonics and maths through conversation**
 
-*Tirupati, Andhra Pradesh, 23 November 2026.* Cogniveda LLP today opened pre-orders for Zivoo, a
-screen-free AI learning toy for children aged 3 to 9. Children talk to Zivoo, with no screen, to hear
+*Tirupati, Andhra Pradesh, 23 November 2026.* Cogniveda LLP today opened pre-orders for Qubbee, a
+screen-free AI learning toy for children aged 3 to 9. Children talk to Qubbee, with no screen, to hear
 and discuss stories, learn shlokas line by line, practise phonics, play a maths game that grows with
 them, and get child-friendly answers to their questions.
 
-Zivoo was founded by S. V. Bharathi, a teacher with more than 15 years of classroom experience. "Children
-learn so much when someone patiently listens and asks them a question back," said Bharathi. "Zivoo gives
+Qubbee was founded by S. V. Bharathi, a teacher with more than 15 years of classroom experience. "Children
+learn so much when someone patiently listens and asks them a question back," said Bharathi. "Qubbee gives
 every child that kind of conversation, without a screen."
 
-Every answer Zivoo gives passes through child-safety checks before it is spoken, recordings of children's
-voices are not saved, and parents choose activities and follow progress in the Zivoo Parents app.
+Every answer Qubbee gives passes through child-safety checks before it is spoken, recordings of children's
+voices are not saved, and parents choose activities and follow progress in the Qubbee Parents app.
 
-Zivoo is available to pre-order in India at an introductory price of ₹5,999 (regular price ₹9,999) until
-31 December 2026, at https://www.zivootoy.in/pre-order.
+Qubbee is available to pre-order in India at an introductory price of ₹5,999 (regular price ₹9,999) until
+31 December 2026, at https://www.qubbee.in/pre-order.
 
 **About Cogniveda LLP.** Cogniveda LLP (LLPIN ACX-8838) is a children's learning company based in
-Tirupati, Andhra Pradesh, India. It makes Zivoo.
+Tirupati, Andhra Pradesh, India. It makes Qubbee.
 
-**Media contact:** sistlavenkatabharathi@gmail.com · Photos and facts: https://www.zivootoy.in/product/zivoo
+**Media contact:** sistlavenkatabharathi@gmail.com · Photos and facts: https://www.qubbee.in/product/qubbee
 
 ## Done in code (29 Oct 2026)
 

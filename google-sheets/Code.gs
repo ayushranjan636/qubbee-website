@@ -1,5 +1,5 @@
 /**
- * Zivoo — pre-order waitlist receiver (Google Apps Script)
+ * Qubbee — pre-order waitlist receiver (Google Apps Script)
  * ---------------------------------------------------------
  * Paste this into Extensions → Apps Script on the Google Sheet that should
  * hold the waitlist, then follow the setup steps in README.md.
@@ -13,7 +13,7 @@
  *    run as a formula (CSV/formula injection).
  */
 
-// Zivoo waitlist spreadsheet:
+// Qubbee waitlist spreadsheet:
 // https://docs.google.com/spreadsheets/d/116oL1-BxNC2oL0AWUpu8COK8zYVe81Uh9PAZKF2DshI/edit
 // Opened by ID so the script works whether it's bound to the sheet or standalone.
 const SPREADSHEET_ID = "116oL1-BxNC2oL0AWUpu8COK8zYVe81Uh9PAZKF2DshI";

@@ -5,16 +5,16 @@ export const toys3to5: Landing = {
   kind: "toys",
   slug: "educational-toys-for-3-to-5-year-olds",
   title: "Educational toys for 3, 4 and 5 year olds: what actually helps",
-  seoTitle: "Best Educational Toys for 3, 4 and 5 Year Olds in India | Zivoo",
+  seoTitle: "Best Educational Toys for 3, 4 and 5 Year Olds in India | Qubbee",
   description:
-    "What makes a good educational toy for ages 3 to 5: talking, stories, counting and pretend play. A parent's guide, and where a talking toy like Zivoo fits.",
+    "What makes a good educational toy for ages 3 to 5: talking, stories, counting and pretend play. A parent's guide, and where a talking toy like Qubbee fits.",
   eyebrow: "Buying guide · Ages 3 to 5",
   answer:
-    "The best educational toys for 3 to 5 year olds get children talking, imagining and counting: building blocks, pretend-play sets, picture books, simple puzzles and toys that hold a conversation. Zivoo is a screen-free talking toy that suits this age: children hear and discuss stories, learn shlokas and rhymes, count, and ask endless “why?” questions.",
+    "The best educational toys for 3 to 5 year olds get children talking, imagining and counting: building blocks, pretend-play sets, picture books, simple puzzles and toys that hold a conversation. Qubbee is a screen-free talking toy that suits this age: children hear and discuss stories, learn shlokas and rhymes, count, and ask endless “why?” questions.",
   highlights: [
     "Ages 3 to 5 are the years of fastest language growth, so conversation matters most.",
     "Choose toys the child drives: open-ended, hands-on and talk-rich.",
-    "A talking toy like Zivoo adds a patient conversation partner, without a screen.",
+    "A talking toy like Qubbee adds a patient conversation partner, without a screen.",
     priceLine,
   ],
   sections: [
@@ -47,24 +47,24 @@ export const toys3to5: Landing = {
             ["Pretend-play sets (kitchen, doctor)", "Language, imagination, social skills", "Yes"],
             ["Picture books", "Vocabulary, listening", "Yes"],
             ["Puzzles and shape sorters", "Shapes, patience, fine motor skills", "Yes"],
-            ["Talking learning toy ([Zivoo](/product/zivoo))", "Language, stories, shlokas, counting, curiosity", "Yes"],
+            ["Talking learning toy ([Qubbee](/product/qubbee))", "Language, stories, shlokas, counting, curiosity", "Yes"],
             ["Tablet learning apps", "Varies; often passive", "No"],
           ],
         },
       ],
     },
     {
-      id: "zivoo",
-      heading: "How a 3 to 5 year old uses Zivoo",
+      id: "qubbee",
+      heading: "How a 3 to 5 year old uses Qubbee",
       blocks: [
         {
           type: "ul",
           items: [
-            "“Hey Zivoo, tell me a story about an elephant.” Then: “Why was the elephant sad?”",
+            "“Hey Qubbee, tell me a story about an elephant.” Then: “Why was the elephant sad?”",
             "“Teach me the Ganesha shloka.” Line by line, repeat-after-me.",
             "“Count to 20.” “Which is bigger, 7 or 9?”",
             "“Why do cats have whiskers?”",
-            "“I feel cross.” Zivoo replies kindly and can lead a calm breathing exercise.",
+            "“I feel cross.” Qubbee replies kindly and can lead a calm breathing exercise.",
           ],
         },
         {
@@ -77,11 +77,11 @@ export const toys3to5: Landing = {
   faqs: [
     {
       q: "What is a good learning toy for a 3 year old?",
-      a: "Choose toys that get a 3 year old talking and imagining: blocks, pretend play, picture books and simple talking toys. Zivoo suits 3 year olds with stories, rhymes, shlokas and counting, all by voice.",
+      a: "Choose toys that get a 3 year old talking and imagining: blocks, pretend play, picture books and simple talking toys. Qubbee suits 3 year olds with stories, rhymes, shlokas and counting, all by voice.",
     },
     {
       q: "Is a talking toy good for a 4 year old's speech?",
-      a: "Back-and-forth conversation supports language development. A talking toy that asks questions back, like Zivoo, gives extra practice, alongside talking with family.",
+      a: "Back-and-forth conversation supports language development. A talking toy that asks questions back, like Qubbee, gives extra practice, alongside talking with family.",
     },
     {
       q: "Should a 5 year old use a tablet for learning?",

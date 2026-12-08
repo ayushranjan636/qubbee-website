@@ -5,34 +5,34 @@ export const shlokaToy: Landing = {
   kind: "toys",
   slug: "shloka-learning-toy",
   title: "Shloka learning toy for kids: learn shlokas line by line",
-  seoTitle: "Shloka Learning Toy for Kids: Learn Shlokas with Meaning | Zivoo",
+  seoTitle: "Shloka Learning Toy for Kids: Learn Shlokas with Meaning | Qubbee",
   description:
-    "A talking toy that teaches children shlokas and mantras line by line, with simple meanings in English. How Zivoo teaches the Ganesha shloka, Gayatri mantra and more.",
+    "A talking toy that teaches children shlokas and mantras line by line, with simple meanings in English. How Qubbee teaches the Ganesha shloka, Gayatri mantra and more.",
   eyebrow: "Shlokas",
   answer:
-    "A shloka learning toy recites shlokas for children and helps them learn the words. Zivoo goes further: it knows nine well-loved shlokas and mantras, including the Ganesha shloka and the Gayatri mantra, explains what each means in simple English, and teaches them line by line with repeat-after-me. It is screen-free and made for children aged 3 to 9.",
+    "A shloka learning toy recites shlokas for children and helps them learn the words. Qubbee goes further: it knows nine well-loved shlokas and mantras, including the Ganesha shloka and the Gayatri mantra, explains what each means in simple English, and teaches them line by line with repeat-after-me. It is screen-free and made for children aged 3 to 9.",
   highlights: [
     "Children learn shlokas by listening and repeating, the way they've always been taught at home.",
-    "Zivoo recites, explains the meaning and teaches line by line.",
-    "No screen: your child just says “Hey Zivoo, teach me a shloka.”",
+    "Qubbee recites, explains the meaning and teaches line by line.",
+    "No screen: your child just says “Hey Qubbee, teach me a shloka.”",
     priceLine,
   ],
   sections: [
     {
       id: "how",
-      heading: "How children learn shlokas with Zivoo",
+      heading: "How children learn shlokas with Qubbee",
       blocks: [
         {
           type: "ol",
           items: [
-            "**Listen.** “Hey Zivoo, say the Ganesha shloka.” Zivoo recites it slowly and clearly.",
-            "**Understand.** “What does it mean?” Zivoo explains in a few simple sentences a young child can follow.",
-            "**Repeat after me.** “Teach me the Gayatri mantra.” Zivoo says one line at a time and waits for your child to say it back.",
+            "**Listen.** “Hey Qubbee, say the Ganesha shloka.” Qubbee recites it slowly and clearly.",
+            "**Understand.** “What does it mean?” Qubbee explains in a few simple sentences a young child can follow.",
+            "**Repeat after me.** “Teach me the Gayatri mantra.” Qubbee says one line at a time and waits for your child to say it back.",
           ],
         },
         {
           type: "p",
-          text: "Repetition is how shlokas have always been passed on: a grandparent says a line, a child repeats it. Zivoo is a patient partner for that daily practice, at bedtime, before school or whenever your child asks.",
+          text: "Repetition is how shlokas have always been passed on: a grandparent says a line, a child repeats it. Qubbee is a patient partner for that daily practice, at bedtime, before school or whenever your child asks.",
         },
       ],
     },
@@ -61,15 +61,15 @@ export const shlokaToy: Landing = {
       blocks: [
         {
           type: "p",
-          text: "The same toy also tells stories, coaches phonics, plays a maths game that grows with your child, and answers their “why?” questions. See [everything Zivoo does](/features).",
+          text: "The same toy also tells stories, coaches phonics, plays a maths game that grows with your child, and answers their “why?” questions. See [everything Qubbee does](/features).",
         },
       ],
     },
   ],
   faqs: [
     {
-      q: "Which shlokas does Zivoo know?",
-      a: "Zivoo knows nine: Vakratunda Mahakaya (Ganesha shloka), Karagre Vasate Lakshmi (morning), Saraswati Namastubhyam (before study), Gurur Brahma (for teachers), Asato Ma Sadgamaya, Om Saha Navavatu, Shubham Karoti Kalyanam (evening lamp), the Gayatri Mantra and Brahmarpanam (before meals). It can recite each one, explain its meaning and teach it line by line.",
+      q: "Which shlokas does Qubbee know?",
+      a: "Qubbee knows nine: Vakratunda Mahakaya (Ganesha shloka), Karagre Vasate Lakshmi (morning), Saraswati Namastubhyam (before study), Gurur Brahma (for teachers), Asato Ma Sadgamaya, Om Saha Navavatu, Shubham Karoti Kalyanam (evening lamp), the Gayatri Mantra and Brahmarpanam (before meals). It can recite each one, explain its meaning and teach it line by line.",
     },
     {
       q: "In what language are shlokas explained?",
@@ -77,7 +77,7 @@ export const shlokaToy: Landing = {
     },
     {
       q: "What age is right to start learning shlokas?",
-      a: "Many children start with short shlokas from about age 3, by listening and repeating. Zivoo is made for children aged 3 to 9.",
+      a: "Many children start with short shlokas from about age 3, by listening and repeating. Qubbee is made for children aged 3 to 9.",
     },
   ],
   keywords: ["shloka toy", "shlokas for kids", "toy that teaches shlokas", "Gayatri mantra for kids", "Ganesha shloka for kids"],

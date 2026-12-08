@@ -69,7 +69,7 @@ export function LandingView({ landing: l }: { landing: LandingWithPath }) {
             <p className="eyebrow">{l.eyebrow}</p>
             <h1 id="landing-title">{l.title}</h1>
             <p className="post-meta">
-              <span>By the Zivoo team</span>
+              <span>By the Qubbee team</span>
               <span aria-hidden="true">·</span>
               <span>
                 Updated <time dateTime={l.updated ?? l.published}>{formatDate(l.updated ?? l.published)}</time>
@@ -126,12 +126,12 @@ export function LandingView({ landing: l }: { landing: LandingWithPath }) {
 
             <aside className="post-callout" aria-labelledby="landing-cta">
               <p className="post-callout-title" id="landing-cta">
-                Zivoo at a glance
+                Qubbee at a glance
               </p>
               <p>
                 Screen-free AI learning toy for ages {product.ages.label}: stories, shlokas, phonics, maths, words and
                 spelling, all by voice. {inr(product.preorder.price)} <s>{inr(product.preorder.listPrice)}</s>,
-                pre-orders open {product.preorder.opensLabel} in India. <Link href={productHref}>See Zivoo</Link> ·{" "}
+                pre-orders open {product.preorder.opensLabel} in India. <Link href={productHref}>See Qubbee</Link> ·{" "}
                 <a href="#waitlist">Join the waitlist</a>
               </p>
             </aside>

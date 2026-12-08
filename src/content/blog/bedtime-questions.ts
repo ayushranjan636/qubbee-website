@@ -18,7 +18,7 @@ export const bedtimeQuestions: Post = {
   ],
   image: {
     src: "/images/story-time.webp",
-    alt: "A parent and child sharing a story beside Zivoo in a softly lit room.",
+    alt: "A parent and child sharing a story beside Qubbee in a softly lit room.",
     width: 1536,
     height: 1024,
   },
@@ -133,8 +133,8 @@ export const bedtimeQuestions: Post = {
         },
         {
           type: "callout",
-          title: "Story reflection with Zivoo",
-          text: "Story time is one of the favourite activities on [Zivoo](/features#stories-title). It tells a short story, or makes one up on any topic, and then asks children what they think, in the spirit of these questions and without a screen.",
+          title: "Story reflection with Qubbee",
+          text: "Story time is one of the favourite activities on [Qubbee](/features#stories-title). It tells a short story, or makes one up on any topic, and then asks children what they think, in the spirit of these questions and without a screen.",
         },
       ],
     },
