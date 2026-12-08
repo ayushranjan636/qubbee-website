@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Zivoo: screen-free learning toy",
-    short_name: "Zivoo",
+    name: "Qubbee: screen-free learning toy",
+    short_name: "Qubbee",
     description: "A screen-free learning toy children talk to.",
     start_url: "/",
     display: "browser",

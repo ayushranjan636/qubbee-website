@@ -50,7 +50,7 @@ export function GET() {
     )
     .join("\n\n---\n\n");
 
-  const body = `# Zivoo: full text\n\nFacts summary: ${absoluteUrl("/llms.txt")}\n\n# Buying guides and comparisons\n\n${guideText}\n\n# Articles for parents\n\n${postText}\n`;
+  const body = `# Qubbee: full text\n\nFacts summary: ${absoluteUrl("/llms.txt")}\n\n# Buying guides and comparisons\n\n${guideText}\n\n# Articles for parents\n\n${postText}\n`;
   return new Response(body, {
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
   });

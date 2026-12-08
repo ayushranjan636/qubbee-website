@@ -10,20 +10,20 @@ import { spawn } from "node:child_process";
 import assert from "node:assert/strict";
 import { test, after, before } from "node:test";
 
-const ORIGIN = "https://www.zivootoy.in";
+const ORIGIN = "https://www.qubbee.in";
 const PORT = 3217;
 const base = `http://127.0.0.1:${PORT}`;
 const PAGES = [
   "/",
   "/features",
   "/about",
-  "/product/zivoo",
+  "/product/qubbee",
   "/pre-order",
   "/safety",
   "/blog",
   "/toys/ai-toy-for-kids",
   "/toys/shloka-learning-toy",
-  "/compare/zivoo-vs-alexa-smart-speakers",
+  "/compare/qubbee-vs-alexa-smart-speakers",
 ];
 let server;
 
@@ -58,8 +58,8 @@ for (const path of PAGES) {
     assert.equal((body.match(/<h1[\s>]/g) || []).length, 1);
     assert.equal((body.match(/<title>/g) || []).length, 1);
     assert.ok(!body.includes("localhost"), "no localhost URLs in HTML");
-    assert.match(attr(body, /<meta property="og:image" content="([^"]+)"/) ?? "", /^https:\/\/www\.zivootoy\.in\//);
-    assert.match(attr(body, /<meta property="og:url" content="([^"]+)"/) ?? "", /^https:\/\/www\.zivootoy\.in/);
+    assert.match(attr(body, /<meta property="og:image" content="([^"]+)"/) ?? "", /^https:\/\/www\.qubbee\.in\//);
+    assert.match(attr(body, /<meta property="og:url" content="([^"]+)"/) ?? "", /^https:\/\/www\.qubbee\.in/);
     for (const img of body.match(/<img\b[^>]*>/g) || []) assert.match(img, /\balt="/, img.slice(0, 90));
     for (const m of body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(m[1]);
     assert.doesNotMatch(body, /noindex/);
@@ -80,7 +80,7 @@ test("titles and descriptions are unique across pages", async () => {
 });
 
 test("Product JSON-LD has the confirmed India pre-order offer and no invented ratings", async () => {
-  const { body } = await get("/product/zivoo");
+  const { body } = await get("/product/qubbee");
   assert.match(body, /"@type":"Product"/);
   assert.match(body, /"price":5999,"priceCurrency":"INR"/);
   assert.match(body, /"availabilityStarts":"2026-11-23"/);
@@ -105,7 +105,7 @@ test("robots.txt allows crawling, blocks only /api/, names AI crawlers, points t
   const { body } = await get("/robots.txt");
   for (const bot of ["GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Google-Extended"]) assert.match(body, new RegExp(`User-Agent: ${bot}`));
   assert.match(body, /User-Agent: \*\nAllow: \/\nDisallow: \/api\//);
-  assert.match(body, /Sitemap: https:\/\/www\.zivootoy\.in\/sitemap\.xml/);
+  assert.match(body, /Sitemap: https:\/\/www\.qubbee\.in\/sitemap\.xml/);
 });
 
 test("llms.txt and llms-full.txt carry the current launch facts", async () => {
@@ -115,7 +115,7 @@ test("llms.txt and llms-full.txt carry the current launch facts", async () => {
   assert.doesNotMatch(body, /in development|(?<!\d)1 December|₹4,999/i);
   const full = await get("/llms-full.txt");
   assert.equal(full.status, 200);
-  assert.match(full.body, /Zivoo vs Alexa/);
+  assert.match(full.body, /Qubbee vs Alexa/);
 });
 
 test("no stale launch facts on any page", async () => {

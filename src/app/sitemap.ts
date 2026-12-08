@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages: MetadataRoute.Sitemap = [
     { url: absoluteUrl("/"), lastModified: SITE_UPDATED, changeFrequency: "weekly", priority: 1 },
     {
-      url: absoluteUrl("/product/zivoo"),
+      url: absoluteUrl("/product/qubbee"),
       lastModified: SITE_UPDATED,
       changeFrequency: "weekly",
       priority: 0.9,

@@ -4,7 +4,7 @@ import type { Section } from "@/content/blog/types";
  * Buying-guide and comparison pages ("/toys/…" and "/compare/…").
  *
  * Each page targets one thing parents search for ("AI toy for kids",
- * "shloka toy", "Zivoo vs Alexa"), opens with a short direct answer that
+ * "shloka toy", "Qubbee vs Alexa"), opens with a short direct answer that
  * search snippets and AI assistants can quote, then gives facts, a table and
  * FAQs. Inline markup is the same as the blog: [text](/path) and **bold**.
  */

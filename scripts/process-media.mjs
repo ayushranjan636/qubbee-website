@@ -5,7 +5,7 @@
  *
  *   node scripts/process-media.mjs
  *
- * Feature cards: the "Product render · Zivoo is in development" footer is removed
+ * Feature cards: the "Product render · Qubbee is in development" footer is removed
  * and copy that no longer matches launch facts is repainted, so images never
  * contradict the page text (src/lib/site.ts).
  */
@@ -19,15 +19,15 @@ const GREY = "#525655"; // card body text
 const FONT = "Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif";
 
 const angles = [
-  ["zivoo_09_hero", "zivoo-hero"],
-  ["zivoo_01_front", "zivoo-angle-front"],
-  ["zivoo_02_front_left", "zivoo-angle-front-left"],
-  ["zivoo_03_front_right", "zivoo-angle-front-right"],
-  ["zivoo_04_left_side", "zivoo-angle-left"],
-  ["zivoo_05_right_side", "zivoo-angle-right"],
-  ["zivoo_06_back", "zivoo-angle-back"],
-  ["zivoo_07_back_angle", "zivoo-angle-back-three-quarter"],
-  ["zivoo_08_top", "zivoo-angle-top"],
+  ["qubbee_09_hero", "qubbee-hero"],
+  ["qubbee_01_front", "qubbee-angle-front"],
+  ["qubbee_02_front_left", "qubbee-angle-front-left"],
+  ["qubbee_03_front_right", "qubbee-angle-front-right"],
+  ["qubbee_04_left_side", "qubbee-angle-left"],
+  ["qubbee_05_right_side", "qubbee-angle-right"],
+  ["qubbee_06_back", "qubbee-angle-back"],
+  ["qubbee_07_back_angle", "qubbee-angle-back-three-quarter"],
+  ["qubbee_08_top", "qubbee-angle-top"],
 ];
 
 // Cards use either white or #F5F7F6; the fill is sampled per card (see BG_TOKEN below).
@@ -38,23 +38,23 @@ const lines = (x, baselines, texts, size = 28) =>
     .map((t, i) => `<text x="${x}" y="${baselines[i]}" font-family="${FONT}" font-size="${size}" fill="${GREY}">${t}</text>`)
     .join("");
 
-/** Footer disclaimer sits at y≈1916–1945, x 112–~1000; the "Zivoo" wordmark on the right stays. */
+/** Footer disclaimer sits at y≈1916–1945, x 112–~1000; the "Qubbee" wordmark on the right stays. */
 const footer = rect(90, 1900, 1500, 64);
 
 const features = [
-  ["zivoo_feature_01_meet_zivoo", "zivoo-feature-meet", ""],
-  ["zivoo_feature_02_hey_zivoo", "zivoo-feature-hey-zivoo", ""],
+  ["qubbee_feature_01_meet_qubbee", "qubbee-feature-meet", ""],
+  ["qubbee_feature_02_hey_qubbee", "qubbee-feature-hey-qubbee", ""],
   [
-    "zivoo_feature_03_privacy_mic_switch",
-    "zivoo-feature-privacy",
+    "qubbee_feature_03_privacy_mic_switch",
+    "qubbee-feature-privacy",
     rect(1410, 1000, 560, 125) +
       lines(1421, [1029, 1070, 1111], ["Speech is used to answer, then", "discarded. Parents see learning", "insights, never recordings."]) +
       rect(1410, 1222, 560, 125) +
       lines(1421, [1251, 1292], ["Choose what your child learns", "and see how they&#8217;re growing."]),
   ],
-  ["zivoo_feature_04_learning_modes", "zivoo-feature-practice", ""],
-  ["zivoo_feature_06_battery", "zivoo-feature-battery", ""],
-  ["zivoo_feature_07_size", "zivoo-feature-size", rect(100, 1795, 700, 55) + lines(112, [1832], ["160 &#215; 140 &#215; 94 mm"])],
+  ["qubbee_feature_04_learning_modes", "qubbee-feature-practice", ""],
+  ["qubbee_feature_06_battery", "qubbee-feature-battery", ""],
+  ["qubbee_feature_07_size", "qubbee-feature-size", rect(100, 1795, 700, 55) + lines(112, [1832], ["160 &#215; 140 &#215; 94 mm"])],
 ];
 
 await mkdir(path.join(root, "images"), { recursive: true });

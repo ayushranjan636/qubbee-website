@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { film } from "@/lib/site";
 
 /**
- * The Zivoo launch film. Nothing downloads until the visitor presses play,
+ * The Qubbee launch film. Nothing downloads until the visitor presses play,
  * it never autoplays, and it uses the lighter 720p file on small screens or
  * when the browser asks to save data.
  */
@@ -47,7 +47,7 @@ export function FilmPlayer({ title = film.title }: { title?: string }) {
           <button type="button" className="film-start" onClick={start}>
             <Image
               src={film.poster}
-              alt="Opening of the Zivoo launch film: the teal toy with its coral talk button, and the words “What if learning didn’t need a screen?”"
+              alt="Opening of the Qubbee launch film: the teal toy with its coral talk button, and the words “What if learning didn’t need a screen?”"
               fill
               sizes="(min-width: 1248px) 1200px, 100vw"
               className="film-poster"

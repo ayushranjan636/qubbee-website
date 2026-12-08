@@ -18,7 +18,7 @@ export const screenFreeGifts: Post = {
   ],
   image: {
     src: "/images/packed-product.webp",
-    alt: "A cream gift box with the Zivoo logo, open to show the toy inside.",
+    alt: "A cream gift box with the Qubbee logo, open to show the toy inside.",
     width: 1536,
     height: 1024,
   },
@@ -80,8 +80,8 @@ export const screenFreeGifts: Post = {
         },
         {
           type: "callout",
-          title: "Zivoo as a gift",
-          text: "[Zivoo](/product/zivoo) is a screen-free AI learning toy for ages 3 to 9: stories, shlokas, phonics, maths, words and spelling, all by voice. [Pre-orders](/pre-order) open in India on 23 November 2026 at an introductory price.",
+          title: "Qubbee as a gift",
+          text: "[Qubbee](/product/qubbee) is a screen-free AI learning toy for ages 3 to 9: stories, shlokas, phonics, maths, words and spelling, all by voice. [Pre-orders](/pre-order) open in India on 23 November 2026 at an introductory price.",
         },
       ],
     },

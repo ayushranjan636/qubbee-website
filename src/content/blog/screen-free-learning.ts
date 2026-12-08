@@ -18,7 +18,7 @@ export const screenFreeLearning: Post = {
   ],
   image: {
     src: "/images/child-with-zivoo.webp",
-    alt: "A young girl lying on a rug, smiling and talking to Zivoo.",
+    alt: "A young girl lying on a rug, smiling and talking to Qubbee.",
     width: 1536,
     height: 1024,
   },
@@ -124,8 +124,8 @@ export const screenFreeLearning: Post = {
         },
         {
           type: "callout",
-          title: "Where Zivoo fits",
-          text: "We're developing [Zivoo](/features), a screen-free learning toy children talk to, to offer these kinds of spoken word, spelling, maths and story activities. It's designed to work alongside family conversation, not replace it, and it needs Wi-Fi.",
+          title: "Where Qubbee fits",
+          text: "We're developing [Qubbee](/features), a screen-free learning toy children talk to, to offer these kinds of spoken word, spelling, maths and story activities. It's designed to work alongside family conversation, not replace it, and it needs Wi-Fi.",
         },
       ],
     },

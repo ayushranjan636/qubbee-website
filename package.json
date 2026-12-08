@@ -1,8 +1,8 @@
 {
-  "name": "zivoo-website",
+  "name": "qubbee-website",
   "version": "0.1.0",
   "private": true,
-  "description": "Marketing and pre-order waitlist website for Zivoo by Cogniveda LLP.",
+  "description": "Marketing and pre-order waitlist website for Qubbee by Cogniveda LLP.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

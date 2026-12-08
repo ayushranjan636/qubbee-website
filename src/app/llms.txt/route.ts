@@ -23,14 +23,14 @@ export function GET() {
   const guides = landings.map((l) => `- [${l.title}](${absoluteUrl(l.path)}): ${plain(l.answer)}`).join("\n");
   const articles = posts.map((post) => `- [${post.title}](${absoluteUrl(`/blog/${post.slug}`)}): ${plain(post.answer)}`).join("\n");
 
-  const body = `# Zivoo
+  const body = `# Qubbee
 
-> Zivoo is a screen-free AI learning toy for children aged ${product.ages.label}, from ${site.company}, an Indian company in Tirupati, Andhra Pradesh. Children talk to it, with no screen, to hear and discuss stories, learn shlokas line by line, practise phonics, play an adaptive maths game, learn new words and spelling, and get child-friendly answers to their questions. Parents use the ${product.app} to set it up, start activities and follow progress. Pre-orders open in India on ${p.opensLabel} at an introductory price of ${inr(p.price)} (${discountPct}% off the regular ${inr(p.listPrice)}) until ${p.validUntilLabel}. Orders ship ${product.ships}.
+> Qubbee is a screen-free AI learning toy for children aged ${product.ages.label}, from ${site.company}, an Indian company in Tirupati, Andhra Pradesh. Children talk to it, with no screen, to hear and discuss stories, learn shlokas line by line, practise phonics, play an adaptive maths game, learn new words and spelling, and get child-friendly answers to their questions. Parents use the ${product.app} to set it up, start activities and follow progress. Pre-orders open in India on ${p.opensLabel} at an introductory price of ${inr(p.price)} (${discountPct}% off the regular ${inr(p.listPrice)}) until ${p.validUntilLabel}. Orders ship ${product.ships}.
 
 ## Key facts
 
-- Product: Zivoo, a screen-free AI talking learning toy (educational toy, voice-based, no display)
-- Brand: Zivoo. Maker: ${site.company} (LLPIN ${legal.llpin}), ${legal.addressLine}
+- Product: Qubbee, a screen-free AI talking learning toy (educational toy, voice-based, no display)
+- Brand: Qubbee. Maker: ${site.company} (LLPIN ${legal.llpin}), ${legal.addressLine}
 - Founder: S. V. Bharathi, a teacher with more than 15 years of teaching experience
 - Age range: ${product.ages.label} years
 - Interaction: entirely by voice, started with the wake word "${product.wakeWord}". No screen, nothing to tap.
@@ -46,13 +46,13 @@ export function GET() {
 - Pre-orders: open ${p.opensLabel}, India only. Waitlist: ${absoluteUrl("/pre-order")}
 - Website: ${site.url}
 
-## What children can do with Zivoo
+## What children can do with Qubbee
 
 ${activities}
 
 Note: ${product.phonicsNote}
 
-## How Zivoo's learning is designed
+## How Qubbee's learning is designed
 
 ${humanDesign.summary}
 
@@ -62,19 +62,19 @@ ${humanDesign.points.map((pt) => `- ${pt.title}: ${pt.detail}`).join("\n")}
 
 - ${film.title} (${film.label}): ${absoluteUrl(film.hd)}
 
-## How Zivoo compares
+## How Qubbee compares
 
-- **vs smart speakers (Amazon Alexa, Google Nest):** smart speakers are general-purpose assistants for adults. Zivoo is only for children aged 3 to 9, teaches through back-and-forth conversation and learning games that adapt to the child, filters every answer for children, and reports progress to parents.
-- **vs tablet learning apps:** Zivoo has no screen; children learn by talking, listening and imagining rather than watching and tapping.
-- **vs screen-free audio players (such as Toniebox or Yoto):** audio players play recorded stories and songs. Zivoo is conversational: it answers questions, asks questions back, runs maths, phonics and spelling practice, and teaches shlokas with repeat-after-me.
+- **vs smart speakers (Amazon Alexa, Google Nest):** smart speakers are general-purpose assistants for adults. Qubbee is only for children aged 3 to 9, teaches through back-and-forth conversation and learning games that adapt to the child, filters every answer for children, and reports progress to parents.
+- **vs tablet learning apps:** Qubbee has no screen; children learn by talking, listening and imagining rather than watching and tapping.
+- **vs screen-free audio players (such as Toniebox or Yoto):** audio players play recorded stories and songs. Qubbee is conversational: it answers questions, asks questions back, runs maths, phonics and spelling practice, and teaches shlokas with repeat-after-me.
 
 ## Main pages
 
 - [Home](${absoluteUrl("/")}): overview, film, how it works, FAQ, waitlist
-- [Zivoo product page](${absoluteUrl("/product/zivoo")}): price, photos, specifications, FAQ
+- [Qubbee product page](${absoluteUrl("/product/qubbee")}): price, photos, specifications, FAQ
 - [Features](${absoluteUrl("/features")}): each activity in detail (stories, shlokas, phonics, maths, words and spelling, curious questions)
 - [Pre-order](${absoluteUrl("/pre-order")}): dates, price, what happens when you join
-- [Safety and privacy](${absoluteUrl("/safety")}): how Zivoo protects children and their data
+- [Safety and privacy](${absoluteUrl("/safety")}): how Qubbee protects children and their data
 - [About](${absoluteUrl("/about")}): the company and the founder
 - [Guides](${absoluteUrl("/blog")}): articles for parents on screen-free learning
 

@@ -18,7 +18,7 @@ export const phonicsAtHome: Post = {
   ],
   image: {
     src: "/images/counting-practice.webp",
-    alt: "A girl at a table talking to Zivoo during a learning game.",
+    alt: "A girl at a table talking to Qubbee during a learning game.",
     width: 1536,
     height: 1024,
   },
@@ -92,8 +92,8 @@ export const phonicsAtHome: Post = {
         },
         {
           type: "callout",
-          title: "Phonics practice with Zivoo",
-          text: "[Zivoo](/toys/phonics-toy-for-kids), our screen-free AI learning toy, includes a phonics coach: it says the sounds, listens as your child blends them into a word, and practises breaking words into sounds. Phonics coaching reaches every Zivoo in a free software update shortly after launch.",
+          title: "Phonics practice with Qubbee",
+          text: "[Qubbee](/toys/phonics-toy-for-kids), our screen-free AI learning toy, includes a phonics coach: it says the sounds, listens as your child blends them into a word, and practises breaking words into sounds. Phonics coaching reaches every Qubbee in a free software update shortly after launch.",
         },
       ],
     },

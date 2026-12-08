@@ -9,13 +9,13 @@ import { JsonLd } from "@/components/JsonLd";
 import { brandLd, founderLd, ldGraph, organizationLd, websiteLd } from "@/lib/seo";
 import { ogImage, site } from "@/lib/site";
 
-const defaultTitle = "Zivoo | Screen-free AI learning toy for kids aged 3-9";
+const defaultTitle = "Qubbee | Screen-free AI learning toy for kids aged 3-9";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: defaultTitle, template: "%s · Zivoo" },
+  title: { default: defaultTitle, template: "%s · Qubbee" },
   description: site.description,
-  applicationName: "Zivoo",
+  applicationName: "Qubbee",
   authors: [{ name: site.company, url: site.url }],
   creator: site.company,
   publisher: site.company,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "phonics toy",
   ],
   alternates: {
-    types: { "application/rss+xml": [{ url: "/feed.xml", title: "Zivoo: guides for parents" }] },
+    types: { "application/rss+xml": [{ url: "/feed.xml", title: "Qubbee: guides for parents" }] },
   },
   formatDetection: { telephone: false, address: false, email: false },
   robots: {
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Zivoo",
+    siteName: "Qubbee",
     title: defaultTitle,
     description: site.description,
     images: [ogImage],

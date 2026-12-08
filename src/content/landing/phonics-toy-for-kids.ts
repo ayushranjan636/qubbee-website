@@ -5,31 +5,31 @@ export const phonicsToy: Landing = {
   kind: "toys",
   slug: "phonics-toy-for-kids",
   title: "Phonics toy for kids: practise sounds by talking",
-  seoTitle: "Phonics Toy for Kids: Screen-Free Phonics by Voice | Zivoo",
+  seoTitle: "Phonics Toy for Kids: Screen-Free Phonics by Voice | Qubbee",
   description:
-    "A phonics toy that listens: how Zivoo helps kids aged 3 to 9 blend sounds into words, break words into sounds and say them back, with no screen.",
+    "A phonics toy that listens: how Qubbee helps kids aged 3 to 9 blend sounds into words, break words into sounds and say them back, with no screen.",
   eyebrow: "Phonics",
   answer:
-    "A phonics toy helps children connect letters with their sounds, the foundation of reading. Most phonics toys press-and-play recorded sounds. Zivoo is a talking phonics coach: it says the sounds, listens as your child blends them into words or breaks words into sounds, and responds to what it hears. It is screen-free and made for ages 3 to 9.",
+    "A phonics toy helps children connect letters with their sounds, the foundation of reading. Most phonics toys press-and-play recorded sounds. Qubbee is a talking phonics coach: it says the sounds, listens as your child blends them into words or breaks words into sounds, and responds to what it hears. It is screen-free and made for ages 3 to 9.",
   highlights: [
     "Phonics is about hearing and saying sounds, which is exactly what a voice toy is good at.",
-    "Zivoo coaches the three core skills: blending, segmenting and saying sounds.",
+    "Qubbee coaches the three core skills: blending, segmenting and saying sounds.",
     "Spelling out loud, one letter at a time, builds on the same skills.",
     priceLine,
   ],
   sections: [
     {
       id: "skills",
-      heading: "The phonics skills Zivoo practises",
+      heading: "The phonics skills Qubbee practises",
       blocks: [
         {
           type: "table",
           caption: "Core phonics skills",
-          head: ["Skill", "What it means", "With Zivoo"],
+          head: ["Skill", "What it means", "With Qubbee"],
           rows: [
-            ["Blending", "Joining sounds into a word", "Zivoo says /k/ /a/ /t/ and your child says “cat”"],
+            ["Blending", "Joining sounds into a word", "Qubbee says /k/ /a/ /t/ and your child says “cat”"],
             ["Segmenting", "Breaking a word into sounds", "Your child splits “dog” into /d/ /o/ /g/"],
-            ["Saying sounds", "Producing each sound clearly", "Zivoo models a sound and listens as your child says it back"],
+            ["Saying sounds", "Producing each sound clearly", "Qubbee models a sound and listens as your child says it back"],
             ["Spelling", "Matching sounds to letters", "“How do you spell ship?” S · H · I · P"],
           ],
         },
@@ -55,7 +55,7 @@ export const phonicsToy: Landing = {
       blocks: [
         {
           type: "p",
-          text: "Young voices, accents and background noise can sometimes lead any speech system to mishear. Zivoo is a patient practice partner, not an exam, and it never scolds.",
+          text: "Young voices, accents and background noise can sometimes lead any speech system to mishear. Qubbee is a patient practice partner, not an exam, and it never scolds.",
         },
       ],
     },
@@ -63,15 +63,15 @@ export const phonicsToy: Landing = {
   faqs: [
     {
       q: "What age should children start phonics?",
-      a: "Many children begin oral phonics, hearing and saying sounds, from about age 3 to 4, and move to reading letters at 4 to 6. Zivoo supports children aged 3 to 9.",
+      a: "Many children begin oral phonics, hearing and saying sounds, from about age 3 to 4, and move to reading letters at 4 to 6. Qubbee supports children aged 3 to 9.",
     },
     {
-      q: "Does Zivoo teach reading?",
-      a: "Zivoo practises the spoken foundations of reading: blending, segmenting, saying sounds and spelling out loud. It complements reading books together.",
+      q: "Does Qubbee teach reading?",
+      a: "Qubbee practises the spoken foundations of reading: blending, segmenting, saying sounds and spelling out loud. It complements reading books together.",
     },
     {
-      q: "Is Zivoo's phonics coach available now?",
-      a: "Phonics is part of Zivoo. Phonics coaching reaches every Zivoo in a free software update shortly after launch.",
+      q: "Is Qubbee's phonics coach available now?",
+      a: "Phonics is part of Qubbee. Phonics coaching reaches every Qubbee in a free software update shortly after launch.",
     },
   ],
   keywords: ["phonics toy", "phonics toy for kids India", "phonics learning toy", "talking phonics toy", "phonics practice at home"],

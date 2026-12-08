@@ -18,7 +18,7 @@ export const conversationVocabulary: Post = {
   ],
   image: {
     src: "/images/zivoo-facing.webp",
-    alt: "Zivoo facing forward, showing its friendly face panel and coral top button.",
+    alt: "Qubbee facing forward, showing its friendly face panel and coral top button.",
     width: 1536,
     height: 1024,
   },
@@ -86,7 +86,7 @@ export const conversationVocabulary: Post = {
         {
           type: "callout",
           title: "A note on toys",
-          text: "No toy replaces a responsive adult. Conversational toys can add extra practice, though. That's the role we're designing [Zivoo](/product/zivoo) for: a screen-free toy that explains a word simply, then asks the child to use it.",
+          text: "No toy replaces a responsive adult. Conversational toys can add extra practice, though. That's the role we're designing [Qubbee](/product/qubbee) for: a screen-free toy that explains a word simply, then asks the child to use it.",
         },
       ],
     },

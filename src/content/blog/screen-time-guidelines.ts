@@ -18,7 +18,7 @@ export const screenTimeGuidelines: Post = {
   ],
   image: {
     src: "/images/parent-app.webp",
-    alt: "Two parents looking at a phone together at a table, with Zivoo beside them.",
+    alt: "Two parents looking at a phone together at a table, with Qubbee beside them.",
     width: 1536,
     height: 1024,
   },
@@ -95,12 +95,12 @@ export const screenTimeGuidelines: Post = {
       ],
     },
     {
-      id: "where-zivoo-fits",
+      id: "where-qubbee-fits",
       heading: "Where a screen-free learning toy can fit",
       blocks: [
         {
           type: "p",
-          text: "Nothing replaces time with a parent or carer. A screen-free toy can, though, give children another way to practise talking, listening and thinking without a display. That's the idea behind [Zivoo](/product/zivoo), a screen-free AI learning toy for children aged 3 to 9. Children talk to it for stories, shlokas, phonics, maths, words and spelling, with no display at all.",
+          text: "Nothing replaces time with a parent or carer. A screen-free toy can, though, give children another way to practise talking, listening and thinking without a display. That's the idea behind [Qubbee](/product/qubbee), a screen-free AI learning toy for children aged 3 to 9. Children talk to it for stories, shlokas, phonics, maths, words and spelling, with no display at all.",
         },
       ],
     },

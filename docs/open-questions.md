@@ -10,8 +10,8 @@ Answers confirmed by the founder on 10 Oct 2026. The single source of truth in c
 | 3 | Pre-order date / market | Opens 23 November 2026 (updated 29 Oct) | Home lede, product price block, FAQ, Product `offers.availabilityStarts` |
 | 4 | Price | ₹5,999 introductory (40% off ₹9,999) (updated 29 Oct) | Product price block, FAQ, Product `offers` (PreOrder, INR) |
 | 5 | Voice storage | Temporary, on the device only; app shows analysis, not audio | Home parents section, features, FAQ |
-| 6 | Parent app | Zivoo Parents app: growth, performance, activity choice | Home, features, product specs, FAQ |
-| 7 | Listening trigger | Wake word "Hey Zivoo" once switched on | Product specs, features, FAQ |
+| 6 | Parent app | Qubbee Parents app: growth, performance, activity choice | Home, features, product specs, FAQ |
+| 7 | Listening trigger | Wake word "Hey Qubbee" once switched on | Product specs, features, FAQ |
 | 8 | Battery | Up to 50 hours per full charge (design target) | Product specs, features, FAQ |
 | 9 | Safety certification | None yet: building and testing phase | Product status, FAQ ("not yet") |
 | 10 | Founder | S. V. Bharathi, Founder, 15+ years teaching | About page, `Person` + Organization `founder` JSON-LD |

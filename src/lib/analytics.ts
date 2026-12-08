@@ -14,7 +14,7 @@ export function trackEvent(name: EventName, props: Props = {}) {
   const w = window as Window & { gtag?: (...args: unknown[]) => void };
   try {
     w.gtag?.("event", name, props);
-    window.dispatchEvent(new CustomEvent("zivoo:analytics", { detail: { name, props } }));
+    window.dispatchEvent(new CustomEvent("qubbee:analytics", { detail: { name, props } }));
   } catch {
     /* analytics must never break the page */
   }

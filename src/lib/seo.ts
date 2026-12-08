@@ -12,7 +12,7 @@ type PageMetaInput = {
   title: string;
   description: string;
   path: string;
-  /** Use an absolute title (skips the "· Zivoo" template). */
+  /** Use an absolute title (skips the "· Qubbee" template). */
   absoluteTitle?: boolean;
   image?: { url: string; width: number; height: number; alt: string };
   type?: "website" | "article";
@@ -32,7 +32,7 @@ export function pageMetadata({
   modifiedTime,
   tags,
 }: PageMetaInput): Metadata {
-  const fullTitle = absoluteTitle ? title : `${title} · Zivoo`;
+  const fullTitle = absoluteTitle ? title : `${title} · Qubbee`;
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
@@ -40,7 +40,7 @@ export function pageMetadata({
     openGraph: {
       type,
       url: path,
-      siteName: "Zivoo",
+      siteName: "Qubbee",
       title: fullTitle,
       description,
       images: [image],
@@ -62,7 +62,7 @@ export function pageMetadata({
 
 export const ORG_ID = `${site.url}/#organization`;
 export const WEBSITE_ID = `${site.url}/#website`;
-export const PRODUCT_ID = `${site.url}/product/zivoo#product`;
+export const PRODUCT_ID = `${site.url}/product/qubbee#product`;
 export const FOUNDER_ID = `${site.url}/about#founder`;
 export const BRAND_ID = `${site.url}/#brand`;
 
@@ -72,7 +72,7 @@ export const founderLd = {
   "@id": FOUNDER_ID,
   name: "S. V. Bharathi",
   jobTitle: "Founder",
-  description: "Founder of Zivoo, with more than 15 years of experience in teaching.",
+  description: "Founder of Qubbee, with more than 15 years of experience in teaching.",
   knowsAbout: ["Teaching", "Early childhood learning", "Language development", "Phonics", "Curriculum design for young children"],
   worksFor: { "@id": ORG_ID },
   url: `${site.url}/about#founder`,
@@ -82,9 +82,9 @@ export const organizationLd = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: site.company,
-  alternateName: ["Zivoo", "Cogniveda"],
+  alternateName: ["Qubbee", "Cogniveda"],
   description:
-    "Cogniveda LLP is an Indian children's learning company in Tirupati, Andhra Pradesh. It makes Zivoo, a screen-free AI learning toy for children aged 3 to 9.",
+    "Cogniveda LLP is an Indian children's learning company in Tirupati, Andhra Pradesh. It makes Qubbee, a screen-free AI learning toy for children aged 3 to 9.",
   url: site.url,
   logo: { "@type": "ImageObject", url: `${site.url}/images/zivoo-logo-dark.png` },
   brand: { "@id": BRAND_ID },
@@ -128,7 +128,7 @@ export const organizationLd = {
 export const brandLd = {
   "@type": "Brand",
   "@id": BRAND_ID,
-  name: "Zivoo",
+  name: "Qubbee",
   slogan: "Big questions. Little conversations.",
   logo: `${site.url}/images/zivoo-logo-dark.png`,
   url: site.url,
@@ -137,7 +137,7 @@ export const brandLd = {
 
 /**
  * The canonical Product node. Defined once and referenced by @id from every
- * page that mentions Zivoo, so search engines and AI assistants see one
+ * page that mentions Qubbee, so search engines and AI assistants see one
  * consistent product. No rating or review is published until real customer
  * reviews exist.
  */
@@ -158,15 +158,15 @@ export function productLd(images: string[] = productImages) {
   return {
     "@type": "Product",
     "@id": PRODUCT_ID,
-    name: "Zivoo",
-    alternateName: ["Zivoo AI learning toy", "Zivoo talking toy"],
+    name: "Qubbee",
+    alternateName: ["Qubbee AI learning toy", "Qubbee talking toy"],
     description: site.description,
     slogan: "Big questions. Little conversations.",
     category: "Toys & Games > Toys > Educational Toys",
     brand: { "@id": BRAND_ID },
     manufacturer: { "@id": ORG_ID },
     image: images.map((src) => absoluteUrl(src)),
-    url: absoluteUrl("/product/zivoo"),
+    url: absoluteUrl("/product/qubbee"),
     audience: {
       "@type": "PeopleAudience",
       audienceType: "Children aged 3 to 9 and their parents",
@@ -236,8 +236,8 @@ export function productLd(images: string[] = productImages) {
 export const websiteLd = {
   "@type": "WebSite",
   "@id": WEBSITE_ID,
-  name: "Zivoo",
-  alternateName: ["Zivoo screen-free learning toy", "zivootoy.in"],
+  name: "Qubbee",
+  alternateName: ["Qubbee screen-free learning toy", "qubbee.in"],
   url: site.url,
   inLanguage: "en-IN",
   publisher: { "@id": ORG_ID },

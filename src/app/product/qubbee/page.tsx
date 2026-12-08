@@ -10,11 +10,11 @@ import { breadcrumbLd, ldGraph, pageMetadata, productLd } from "@/lib/seo";
 import { discountPct, inr, product } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Zivoo AI Talking Learning Toy for Kids 3-9: ₹5,999 Pre-order",
+  title: "Qubbee AI Talking Learning Toy for Kids 3-9: ₹5,999 Pre-order",
   absoluteTitle: true,
   description:
-    "Zivoo, the screen-free AI talking toy for kids aged 3-9: stories, shlokas, phonics, maths and spelling by voice. ₹5,999 (MRP ₹9,999). Pre-orders open 23 Nov 2026.",
-  path: "/product/zivoo",
+    "Qubbee, the screen-free AI talking toy for kids aged 3-9: stories, shlokas, phonics, maths and spelling by voice. ₹5,999 (MRP ₹9,999). Pre-orders open 23 Nov 2026.",
+  path: "/product/qubbee",
 });
 
 const gallery: GalleryItem[] = [
@@ -25,7 +25,7 @@ const gallery: GalleryItem[] = [
     height: 1200,
     cutout: true,
     label: "Front",
-    alt: "Front of Zivoo: a rounded soft-teal body with a cream face panel, two dark eyes and a small smile, a speaker grille on the lower left and a coral talk button on top.",
+    alt: "Front of Qubbee: a rounded soft-teal body with a cream face panel, two dark eyes and a small smile, a speaker grille on the lower left and a coral talk button on top.",
     caption: "Front view: the face panel, speaker grille and coral talk button.",
   },
   {
@@ -35,7 +35,7 @@ const gallery: GalleryItem[] = [
     height: 1200,
     cutout: true,
     label: "Three-quarter",
-    alt: "Zivoo from the front left: the rounded teal body, cream face panel, speaker grille and coral talk button.",
+    alt: "Qubbee from the front left: the rounded teal body, cream face panel, speaker grille and coral talk button.",
     caption: "Three-quarter view from the front left.",
   },
   {
@@ -45,7 +45,7 @@ const gallery: GalleryItem[] = [
     height: 1200,
     cutout: true,
     label: "Side",
-    alt: "Side of Zivoo: a tall rounded teal shape with a round speaker grille and the edge of the cream face panel.",
+    alt: "Side of Qubbee: a tall rounded teal shape with a round speaker grille and the edge of the cream face panel.",
     caption: "Side view, 9.4 cm deep.",
   },
   {
@@ -55,7 +55,7 @@ const gallery: GalleryItem[] = [
     height: 1200,
     cutout: true,
     label: "Back",
-    alt: "Back of Zivoo: smooth teal shell with the coral talk button on top, a physical microphone switch, a round back panel and a USB-C charging port near the base.",
+    alt: "Back of Qubbee: smooth teal shell with the coral talk button on top, a physical microphone switch, a round back panel and a USB-C charging port near the base.",
     caption: "Back view: the microphone switch and USB-C charging port.",
   },
   {
@@ -65,7 +65,7 @@ const gallery: GalleryItem[] = [
     height: 1200,
     cutout: true,
     label: "Top",
-    alt: "Zivoo from above: the coral talk button and the small microphone hole on top of the rounded teal body.",
+    alt: "Qubbee from above: the coral talk button and the small microphone hole on top of the rounded teal body.",
     caption: "From above: the coral talk button and microphone.",
   },
   {
@@ -74,9 +74,9 @@ const gallery: GalleryItem[] = [
     width: 1600,
     height: 1600,
     cutout: true,
-    label: "Hey Zivoo",
-    alt: "Diagram of Zivoo: microphone on top, a glowing talk button that lights up while Zivoo listens, and a speaker with a warm, friendly voice.",
-    caption: "Say “Hey Zivoo” or press the glowing talk button.",
+    label: "Hey Qubbee",
+    alt: "Diagram of Qubbee: microphone on top, a glowing talk button that lights up while Qubbee listens, and a speaker with a warm, friendly voice.",
+    caption: "Say “Hey Qubbee” or press the glowing talk button.",
   },
   {
     kind: "image",
@@ -85,7 +85,7 @@ const gallery: GalleryItem[] = [
     height: 1600,
     cutout: true,
     label: "Mic switch",
-    alt: "Back of Zivoo with a physical microphone switch: slide to mute, slide back to talk.",
+    alt: "Back of Qubbee with a physical microphone switch: slide to mute, slide back to talk.",
     caption: "A physical mic switch you can see: slide to mute.",
   },
   {
@@ -95,7 +95,7 @@ const gallery: GalleryItem[] = [
     height: 1600,
     cutout: true,
     label: "Size",
-    alt: "Zivoo dimensions: 16 cm wide, 14 cm tall and 9.4 cm deep.",
+    alt: "Qubbee dimensions: 16 cm wide, 14 cm tall and 9.4 cm deep.",
     caption: "16 × 14 × 9.4 cm: small enough to hug.",
   },
   {
@@ -104,8 +104,8 @@ const gallery: GalleryItem[] = [
     width: 1536,
     height: 1024,
     label: "At home",
-    alt: "Zivoo on a wooden shelf beside a row of children's books.",
-    caption: "Zivoo at home beside books.",
+    alt: "Qubbee on a wooden shelf beside a row of children's books.",
+    caption: "Qubbee at home beside books.",
   },
   {
     kind: "image",
@@ -113,8 +113,8 @@ const gallery: GalleryItem[] = [
     width: 1536,
     height: 1024,
     label: "In the box",
-    alt: "Zivoo packaging: a cream box with the Zivoo logo, and an open box showing the toy in a moulded tray beside a quick start guide.",
-    caption: "In the box: Zivoo and a quick start guide.",
+    alt: "Qubbee packaging: a cream box with the Qubbee logo, and an open box showing the toy in a moulded tray beside a quick start guide.",
+    caption: "In the box: Qubbee and a quick start guide.",
   },
 ];
 
@@ -131,7 +131,7 @@ export default function ProductPage() {
             <p className="glass-chip">
               <span className="status-dot" aria-hidden="true" /> Pre-orders open {p.opensLabel}
             </p>
-            <h1 id="product-title">Zivoo: screen-free AI learning toy</h1>
+            <h1 id="product-title">Qubbee: screen-free AI learning toy</h1>
             <p className="product-desc">
               A talking learning toy for children aged {product.ages.label}. No screen: children learn stories,
               shlokas, phonics, maths, words and spelling just by talking.
@@ -218,7 +218,7 @@ export default function ProductPage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">What&rsquo;s inside</p>
-            <h2 id="pact-title">Everything your child can do with Zivoo</h2>
+            <h2 id="pact-title">Everything your child can do with Qubbee</h2>
           </div>
           <dl className="glance">
             {product.activities.map((a) => (
@@ -246,7 +246,7 @@ export default function ProductPage() {
 
       <section className="section section-film" aria-labelledby="pfilm-title">
         <div className="container">
-          <h2 id="pfilm-title" className="section-head">Watch the Zivoo launch film</h2>
+          <h2 id="pfilm-title" className="section-head">Watch the Qubbee launch film</h2>
           <FilmPlayer />
         </div>
       </section>
@@ -268,7 +268,7 @@ export default function ProductPage() {
           productLd(gallery.flatMap((g) => (g.kind === "image" ? [g.src] : []))),
           breadcrumbLd([
             { name: "Home", path: "/" },
-            { name: "Zivoo", path: "/product/zivoo" },
+            { name: "Qubbee", path: "/product/qubbee" },
           ]),
         )}
       />

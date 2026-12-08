@@ -18,7 +18,7 @@ export default function BlogIndexPage() {
         <div className="hero-wash" aria-hidden="true" />
         <div className="container page-hero-inner">
           <p className="glass-chip">
-            <span className="status-dot" aria-hidden="true" /> The Zivoo journal
+            <span className="status-dot" aria-hidden="true" /> The Qubbee journal
           </p>
           <h1 id="blog-title">Screen-free learning, explained for parents.</h1>
           <p className="lede">

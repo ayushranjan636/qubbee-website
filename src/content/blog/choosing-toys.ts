@@ -18,7 +18,7 @@ export const choosingToys: Post = {
   ],
   image: {
     src: "/images/zivoo-on-shelf.webp",
-    alt: "Zivoo sitting on a light wooden shelf beside a few children's books.",
+    alt: "Qubbee sitting on a light wooden shelf beside a few children's books.",
     width: 1536,
     height: 1024,
   },
@@ -126,8 +126,8 @@ export const choosingToys: Post = {
         },
         {
           type: "callout",
-          title: "How we're approaching this with Zivoo",
-          text: "[Zivoo](/product/zivoo) is a screen-free AI learning toy. It listens only after the wake word \"Hey Zivoo\", doesn't save recordings of your child's voice, checks every answer for children before speaking, and lets parents choose activities and see progress in the Zivoo Parents app. Read [how Zivoo keeps children safe](/safety) with the questions above in mind.",
+          title: "How we're approaching this with Qubbee",
+          text: "[Qubbee](/product/qubbee) is a screen-free AI learning toy. It listens only after the wake word \"Hey Qubbee\", doesn't save recordings of your child's voice, checks every answer for children before speaking, and lets parents choose activities and see progress in the Qubbee Parents app. Read [how Qubbee keeps children safe](/safety) with the questions above in mind.",
         },
       ],
     },

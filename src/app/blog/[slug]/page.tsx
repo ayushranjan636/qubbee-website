@@ -87,7 +87,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             </nav>
             <h1 id="post-title">{post.title}</h1>
             <p className="post-meta">
-              <span>By the Zivoo team</span>
+              <span>By the Qubbee team</span>
               <span aria-hidden="true">·</span>
               <time dateTime={post.published}>{formatDate(post.published)}</time>
               {post.updated ? (

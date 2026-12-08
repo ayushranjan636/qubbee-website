@@ -23,7 +23,7 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <Link href={productHref}>The Zivoo product page</Link>
+              <Link href={productHref}>The Qubbee product page</Link>
             </li>
             <li>
               <Link href="/safety">Safety and privacy</Link>
@@ -93,7 +93,7 @@ export function Footer() {
       </div>
       <div className="container footer-base">
         <p>
-          &copy; {year} {site.company}. Zivoo is a trademark of {site.company}.
+          &copy; {year} {site.company}. Qubbee is a trademark of {site.company}.
         </p>
         <p className="footer-legal">
           {legal.name} (LLPIN {legal.llpin}), {legal.addressLine}

@@ -5,16 +5,16 @@ export const aiToy: Landing = {
   kind: "toys",
   slug: "ai-toy-for-kids",
   title: "AI toy for kids: a safe, screen-free AI learning companion",
-  seoTitle: "AI Toy for Kids in India: Safe, Screen-Free Learning | Zivoo",
+  seoTitle: "AI Toy for Kids in India: Safe, Screen-Free Learning | Qubbee",
   description:
-    "What an AI toy for kids is, how to tell if one is safe, and how Zivoo teaches children aged 3 to 9 by conversation, with safety checks on every reply.",
+    "What an AI toy for kids is, how to tell if one is safe, and how Qubbee teaches children aged 3 to 9 by conversation, with safety checks on every reply.",
   eyebrow: "Buying guide",
   answer:
-    "An AI toy for kids uses artificial intelligence to understand what a child says and reply in conversation. A good one is built only for children, filters every answer, never saves recordings, and gives parents control. Zivoo is a screen-free AI learning toy for ages 3 to 9 that does exactly this, made by an Indian company founded by a teacher.",
+    "An AI toy for kids uses artificial intelligence to understand what a child says and reply in conversation. A good one is built only for children, filters every answer, never saves recordings, and gives parents control. Qubbee is a screen-free AI learning toy for ages 3 to 9 that does exactly this, made by an Indian company founded by a teacher.",
   highlights: [
     "AI toys hold real conversations instead of playing fixed recordings.",
     "Safety matters most: look for child-only design, answer filtering, no saved recordings and parent controls.",
-    "Zivoo checks every reply before it speaks and gives gentle, fixed answers to grown-up topics.",
+    "Qubbee checks every reply before it speaks and gives gentle, fixed answers to grown-up topics.",
     priceLine,
   ],
   sections: [
@@ -39,15 +39,15 @@ export const aiToy: Landing = {
         {
           type: "table",
           caption: "Safety questions to ask about any AI toy",
-          head: ["Question", "What Zivoo does"],
+          head: ["Question", "What Qubbee does"],
           rows: [
-            ["Is it built only for children?", "Yes. Zivoo is made for ages 3 to 9 and speaks like a patient teacher, not an adult assistant"],
+            ["Is it built only for children?", "Yes. Qubbee is made for ages 3 to 9 and speaks like a patient teacher, not an adult assistant"],
             ["Are answers filtered?", "Every reply passes child-safety checks before it is spoken"],
             ["What about grown-up or dangerous topics?", "Gentle, fixed replies, with “ask a grown-up” for health, danger and big topics"],
             ["Does it ask for personal details?", "Never. Personal details a child mentions are removed before a question is processed"],
             ["Are recordings saved?", "No. The parent app shows what was practised, never recordings"],
-            ["What can parents control?", "Activities, volume and the loudest volume allowed, in the Zivoo Parents app"],
-            ["What if a child says something worrying?", "Zivoo calmly tells them to talk to a grown-up they trust"],
+            ["What can parents control?", "Activities, volume and the loudest volume allowed, in the Qubbee Parents app"],
+            ["What if a child says something worrying?", "Qubbee calmly tells them to talk to a grown-up they trust"],
           ],
         },
         {
@@ -58,7 +58,7 @@ export const aiToy: Landing = {
     },
     {
       id: "learning",
-      heading: "What children learn with an AI toy like Zivoo",
+      heading: "What children learn with an AI toy like Qubbee",
       blocks: [
         {
           type: "ul",
@@ -73,7 +73,7 @@ export const aiToy: Landing = {
         },
         {
           type: "p",
-          text: "Many common requests, such as stories, shlokas, maths and riddles, are handled by Zivoo's own built-in activities, so answers are fast and predictable. AI is used for open questions and new stories.",
+          text: "Many common requests, such as stories, shlokas, maths and riddles, are handled by Qubbee's own built-in activities, so answers are fast and predictable. AI is used for open questions and new stories.",
         },
       ],
     },
@@ -83,7 +83,7 @@ export const aiToy: Landing = {
       blocks: [
         {
           type: "p",
-          text: "Smart speakers are AI assistants for adults; tablets teach through a screen. An AI learning toy sits between them: conversational like a speaker, educational like an app, but made only for children and without a display. Compare in detail: [Zivoo vs Alexa and smart speakers](/compare/zivoo-vs-alexa-smart-speakers) and [Zivoo vs tablet learning apps](/compare/zivoo-vs-tablet-learning-apps).",
+          text: "Smart speakers are AI assistants for adults; tablets teach through a screen. An AI learning toy sits between them: conversational like a speaker, educational like an app, but made only for children and without a display. Compare in detail: [Qubbee vs Alexa and smart speakers](/compare/qubbee-vs-alexa-smart-speakers) and [Qubbee vs tablet learning apps](/compare/qubbee-vs-tablet-learning-apps).",
         },
       ],
     },
@@ -91,19 +91,19 @@ export const aiToy: Landing = {
   faqs: [
     {
       q: "Are AI toys safe for kids?",
-      a: "They can be, if they are designed only for children. Check that answers are filtered, recordings aren't saved, the toy never asks for personal details, and parents have controls. Zivoo does all of these.",
+      a: "They can be, if they are designed only for children. Check that answers are filtered, recordings aren't saved, the toy never asks for personal details, and parents have controls. Qubbee does all of these.",
     },
     {
       q: "What is the best AI toy for kids in India?",
-      a: "Look for an AI toy made for Indian children: English with an Indian context, culturally familiar content such as shlokas, child-safety filtering and an Indian company you can contact. Zivoo, from Cogniveda LLP in Tirupati, is built around these needs.",
+      a: "Look for an AI toy made for Indian children: English with an Indian context, culturally familiar content such as shlokas, child-safety filtering and an Indian company you can contact. Qubbee, from Cogniveda LLP in Tirupati, is built around these needs.",
     },
     {
       q: "At what age can children use an AI toy?",
-      a: "Zivoo is made for children aged 3 to 9. Younger children enjoy stories, rhymes and counting; older children use spelling, phonics and times tables.",
+      a: "Qubbee is made for children aged 3 to 9. Younger children enjoy stories, rhymes and counting; older children use spelling, phonics and times tables.",
     },
     {
       q: "Does an AI toy need the internet?",
-      a: "Most AI toys, including Zivoo, use home Wi-Fi to hold conversations.",
+      a: "Most AI toys, including Qubbee, use home Wi-Fi to hold conversations.",
     },
   ],
   keywords: ["AI toy for kids", "AI toy India", "safe AI toy for children", "AI learning toy", "AI talking toy"],

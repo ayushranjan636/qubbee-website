@@ -19,8 +19,8 @@ export default function NotFound() {
           <Link href="/" className="btn btn-primary">
             Go to the home page
           </Link>
-          <Link href="/product/zivoo" className="btn btn-secondary">
-            See Zivoo
+          <Link href="/product/qubbee" className="btn btn-secondary">
+            See Qubbee
           </Link>
         </div>
       </div>

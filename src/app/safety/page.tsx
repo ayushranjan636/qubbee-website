@@ -7,37 +7,37 @@ import { absoluteUrl, breadcrumbLd, faqLd, ldGraph, ORG_ID, pageMetadata, PRODUC
 import { product, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Is Zivoo safe for kids? Child safety and privacy, explained",
+  title: "Is Qubbee safe for kids? Child safety and privacy, explained",
   absoluteTitle: true,
   description:
-    "How Zivoo keeps children safe: child-only design, safety checks on every reply, no saved voice recordings, no personal details asked, and parent controls in the app.",
+    "How Qubbee keeps children safe: child-only design, safety checks on every reply, no saved voice recordings, no personal details asked, and parent controls in the app.",
   path: "/safety",
 });
 
 const safetyFaqs: FaqItem[] = [
   {
-    q: "Does Zivoo record my child?",
-    a: `Zivoo doesn't save recordings of your child's voice. Speech is used to understand and answer, then discarded. The ${product.app} shows what was practised, never recordings.`,
+    q: "Does Qubbee record my child?",
+    a: `Qubbee doesn't save recordings of your child's voice. Speech is used to understand and answer, then discarded. The ${product.app} shows what was practised, never recordings.`,
   },
   {
-    q: "When does Zivoo respond?",
-    a: `Zivoo responds after your child says "${product.wakeWord}".`,
+    q: "When does Qubbee respond?",
+    a: `Qubbee responds after your child says "${product.wakeWord}".`,
   },
   {
-    q: "Can Zivoo say something inappropriate?",
-    a: "Zivoo is built to prevent it. Grown-up topics, unkind words and dangerous activities get gentle, fixed replies, and every other reply is checked before it is spoken. No filter is perfect, so we recommend a grown-up nearby, especially for younger children.",
+    q: "Can Qubbee say something inappropriate?",
+    a: "Qubbee is built to prevent it. Grown-up topics, unkind words and dangerous activities get gentle, fixed replies, and every other reply is checked before it is spoken. No filter is perfect, so we recommend a grown-up nearby, especially for younger children.",
   },
   {
-    q: "Will Zivoo ask my child for personal information?",
+    q: "Will Qubbee ask my child for personal information?",
     a: "Never. If a child mentions details such as a phone number or address, they are removed before the question is processed.",
   },
   {
-    q: "What does Zivoo do if a child says something worrying?",
-    a: "If a child says someone is hurting them, that they want to hurt themselves, or describes an emergency, Zivoo always answers calmly that it's not their fault and to tell a grown-up they trust now.",
+    q: "What does Qubbee do if a child says something worrying?",
+    a: "If a child says someone is hurting them, that they want to hurt themselves, or describes an emergency, Qubbee always answers calmly that it's not their fault and to tell a grown-up they trust now.",
   },
   {
     q: "What can parents control?",
-    a: `In the ${product.app} you can start activities, set the volume and the loudest volume allowed, and see your child's progress. Zivoo never goes above your volume limit.`,
+    a: `In the ${product.app} you can start activities, set the volume and the loudest volume allowed, and see your child's progress. Qubbee never goes above your volume limit.`,
   },
 ];
 
@@ -48,9 +48,9 @@ export default function SafetyPage() {
         <div className="hero-wash" aria-hidden="true" />
         <div className="container page-hero-inner">
           <p className="eyebrow">Safety and privacy</p>
-          <h1 id="safety-title">How Zivoo keeps children safe</h1>
+          <h1 id="safety-title">How Qubbee keeps children safe</h1>
           <p className="lede">
-            Zivoo is made only for children aged {product.ages.label}. Every answer passes child-safety checks before
+            Qubbee is made only for children aged {product.ages.label}. Every answer passes child-safety checks before
             it is spoken, recordings of your child&rsquo;s voice aren&rsquo;t saved, and parents stay in control.
           </p>
         </div>
@@ -80,19 +80,19 @@ export default function SafetyPage() {
             </li>
             <li>
               <h3>4. Every sentence checked</h3>
-              <p>Each sentence is checked before Zivoo speaks it: no links, no unsafe words, never asking for personal details.</p>
+              <p>Each sentence is checked before Qubbee speaks it: no links, no unsafe words, never asking for personal details.</p>
             </li>
             <li>
               <h3>5. A gentle, honest character</h3>
               <p>
-                Zivoo speaks like a patient teacher, says it is a toy, not a person, keeps no secrets with children,
+                Qubbee speaks like a patient teacher, says it is a toy, not a person, keeps no secrets with children,
                 and says &ldquo;ask a grown-up&rdquo; for health, danger and big topics.
               </p>
             </li>
           </ol>
           <p className="honest-note">
             <strong>Our honest note.</strong> Safety checks reduce risk; they can&rsquo;t replace a grown-up. We
-            recommend Zivoo is used where a parent or carer is nearby.
+            recommend Qubbee is used where a parent or carer is nearby.
           </p>
         </div>
       </section>
@@ -140,7 +140,7 @@ export default function SafetyPage() {
             "@type": "WebPage",
             "@id": `${absoluteUrl("/safety")}#webpage`,
             url: absoluteUrl("/safety"),
-            name: "How Zivoo keeps children safe",
+            name: "How Qubbee keeps children safe",
             about: { "@id": PRODUCT_ID },
             publisher: { "@id": ORG_ID },
             inLanguage: "en-IN",
