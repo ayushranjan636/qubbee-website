@@ -75,7 +75,7 @@ export const appDownloads = {
 } as const;
 
 /** Where /app/android redirects: the latest signed APK (public, read-only S3 object). */
-export const ANDROID_APK_URL = "https://zivoo-app-downloads.s3.ap-south-1.amazonaws.com/android/Zivoo.apk";
+export const ANDROID_APK_URL = "https://zivoo-app-downloads-020408743919.s3.ap-south-1.amazonaws.com/android/Qubbee.apk";
 
 /**
  * Product facts confirmed by the founder (10 Oct 2026, updated 29 Oct 2026:
